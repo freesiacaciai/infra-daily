@@ -1,0 +1,765 @@
+{
+ "date": "2026-12-03",
+ "generated_at": "2026-12-03T02:34+09:00",
+ "n_news": 144,
+ "fallback": null,
+ "top3": [
+  "미국 의회가 송전·발전 인허가 개혁법(BAAJA)을 상하원에서 통과시켰고, 데이터센터와 비트코인 채굴업체가 송전망 증설 비용을 부담하는 방향도 함께 담겼다.",
+  "SpaceX의 멤피스 AI 컴퓨팅 센터가 TVA 송전망에 연결돼 약 1GW가 추가됐고, 별도로 Bloom Energy 4.3GW 규모의 자체 발전 구상도 나와 AI 전력 조달이 계통과 현장 발전 양쪽으로 커지고 있다.",
+  "일본 정부가 GX 실행회의에서 발전소 인근 등을 데이터센터 '우선 유도 지역'으로 두는 방안을 내놨고, 구체안은 연내 정리할 계획이다."
+ ],
+ "sections": [
+  {
+   "topic": "전력·그리드",
+   "points": [
+    {
+     "text": "미국 의회가 에너지 인허가 개혁법(BAAJA)을 상하원에서 통과시켜 대통령에게 넘겼고, 트럼프 대통령도 지지하는 것으로 보도됐다. 일부 보도는 송전망 건설 기간이 10년에서 2년으로 줄 수 있다고 전하는데, 이는 데이터센터 전력 접속의 병목인 인허가 지연을 정면으로 다룬다는 점에서 중요하다.",
+     "refs": [
+      "1018776c",
+      "fc4f313d",
+      "f4ece88d",
+      "894e9fef"
+     ]
+    },
+    {
+     "text": "같은 입법 흐름에서 데이터센터와 비트코인 채굴업체가 송전망 증설 비용을 자체 부담하도록 하는 내용이 포함됐고, 약 1.3조 엔 규모의 망 투자 비용이 주민 요금으로 넘어가는 문제가 배경으로 지적됐다. 대규모 부하의 비용 원인자 부담 원칙이 제도화되는 변화다.",
+     "refs": [
+      "f678e86f",
+      "0287c23b",
+      "11188fec",
+      "0b6c193b",
+      "7581a94c"
+     ]
+    },
+    {
+     "text": "SpaceX의 멤피스 AI 컴퓨팅 센터가 TVA 송전망에 연결돼 약 1GW의 전력이 추가됐다고 머스크가 밝혔다. AI 클러스터 한 곳이 단일 계통에서 기가와트급 부하를 만든다는 점에서 지역 계통 계획에 부담이 커진다.",
+     "refs": [
+      "671f8a41",
+      "6474fef2"
+     ]
+    },
+    {
+     "text": "미국 데이터센터 수요로 한국 전력기기 업체들의 변압기·배전 수주가 늘고 있고, 케이블과 부품 업체로 수주 범위가 넓어지고 있다. 다만 효성중공업은 3분기 매출이 이연돼 4분기 회복 조건이 관건으로 거론된다.",
+     "refs": [
+      "572e5448",
+      "a73241df",
+      "abb91b3c",
+      "1d0e9b54"
+     ]
+    }
+   ]
+  },
+  {
+   "topic": "데이터센터 냉각",
+   "points": [
+    {
+     "text": "자동차 열관리 업체, 삼성·LG, Danfoss 같은 기존 열관리·공조 업체가 AI 데이터센터 냉각으로 사업을 넓히고 있다. 국내에서는 CLK가 구미 AI 데이터센터용 약 1000억 원 규모 칠러를 수주했다. 고밀도 서버로 냉각이 독립된 설비 시장이 되고 있다는 신호다.",
+     "refs": [
+      "edd3518f",
+      "8212cad1",
+      "e94c4607",
+      "307fc3b5",
+      "599a5b6e",
+      "1773695d"
+     ]
+    },
+    {
+     "text": "Schneider Electric과 Veolia가 데이터센터 액체냉각의 수명주기 서비스(유지·재활용 등)에서 협력한다고 발표했다. 액체냉각이 도입 단계를 지나 운영·폐기 관리까지 산업화되고 있음을 보여준다.",
+     "refs": [
+      "2770a613"
+     ]
+    },
+    {
+     "text": "유럽의 AI 데이터센터 확장은 물 회복탄력성 부족이라는 제약에 직면해 있다는 지적이 나왔다. 냉각 방식 선택이 전력뿐 아니라 수자원 제약과도 연결되는 문제다.",
+     "refs": [
+      "4cf8defc"
+     ]
+    },
+    {
+     "text": "액체냉각과 CDU 시장이 빠르게 성장한다는 시장 전망 자료가 잇따랐다. 홍보성 리포트라 수치 자체보다 방향성 참고용으로 보는 것이 적절하다.",
+     "refs": [
+      "bb9ed002",
+      "3d0e6909",
+      "4ec5781c",
+      "063838ca"
+     ]
+    }
+   ]
+  },
+  {
+   "topic": "광통신",
+   "points": [
+    {
+     "text": "한 리서치사가 Marvell을 하향하며, 광 DSP 사업이 CPO(공동 패키징 광학) 확산의 위협을 받을 수 있다고 경고했다. CPO가 확산되면 플러거블 광모듈 중심의 부품 구조가 바뀔 수 있다는 기술 흐름의 문제다. 한편 CPO 시장은 연 64%대 성장한다는 전망도 나왔다.",
+     "refs": [
+      "34f31969",
+      "2c6a59a0",
+      "65117a03"
+     ]
+    },
+    {
+     "text": "중국은 데이터센터 호황 속에 광칩 투자를 늘리고 있고, 거광과기는 둥관 공장에서 광통신 부품을 월 400만 개 생산하는 것을 목표로 증설에 나섰다. 광부품 공급망에서 중국의 비중이 더 커질 수 있다.",
+     "refs": [
+      "15e13b04",
+      "4aabdacd"
+     ]
+    },
+    {
+     "text": "반도체 칩에 청색 레이저를 집적하는 기술이 보도돼 광통신·양자기술 소형화의 가능성이 제시됐다. 아직 초기 연구 단계로 보인다.",
+     "refs": [
+      "3121c1df"
+     ]
+    }
+   ]
+  },
+  {
+   "topic": "가스터빈·발전",
+   "points": [
+    {
+     "text": "SpaceX가 Starbase 컴퓨팅 전력으로 Bloom Energy의 4.3GW 규모 발전을 쓰는 구상을 내놨고, 머스크는 필요 전력이 8~10GW에 이를 수 있다고 말했다. 계통 접속 지연을 피하려는 현장 자체 발전이 AI 인프라의 한 갈래로 커지고 있다.",
+     "refs": [
+      "df3f5ab2",
+      "26e35e1c",
+      "2d407036"
+     ]
+    },
+    {
+     "text": "Siemens Energy CEO는 전력 수요 때문에 데이터센터 붐이 이어질 것으로 봤다. 가스터빈 등 발전설비 수요가 단기 유행이 아니라 구조적일 수 있다는 공급사 쪽 시각이다.",
+     "refs": [
+      "b722d499"
+     ]
+    },
+    {
+     "text": "두산에너빌리티는 가스터빈 25기를 수주했는데, 이 중 미국 12기는 정비 매출로 이어지는지가 관건으로 지적된다. 국내에서는 고양창릉 복합발전을 5400억 원에 수주해 터빈부터 EPC까지 맡는다.",
+     "refs": [
+      "ea887a5c",
+      "c62e2a91"
+     ]
+    },
+    {
+     "text": "에기평이 SMR 로봇 활용 제작지원센터 건립에 착수했고, 창원·경남 원전 기업들은 북미 SMR·MMR 시장 진출 전략을 모색하고 있다. 소형 원전 공급망에서 제작 자동화와 해외 진출이 함께 진행되는 흐름이다.",
+     "refs": [
+      "8f9f7873",
+      "6e9e2a7c"
+     ]
+    }
+   ]
+  },
+  {
+   "topic": "원전 해체",
+   "points": [
+    {
+     "text": "두산·현대·대우 등 국내 건설·중공업 업체들이 고리 1호기 해체를 발판으로 대형 해체 시장을 노리고 있다. 첫 상업로 해체 실적이 이후 국내외 수주 경쟁력을 좌우할 수 있다.",
+     "refs": [
+      "a0d97600"
+     ]
+    },
+    {
+     "text": "스웨덴의 열분해 기술이 방사성폐기물 부피를 90% 줄일 수 있다고 주목받았고, IAEA는 핀란드의 원자력 규제체계를 호평하면서 방폐물 관리 후속과제를 제시했다. 해체의 비용과 일정은 폐기물 감량과 처분 체계에 크게 좌우된다.",
+     "refs": [
+      "d2d7b9c4",
+      "df618e2d"
+     ]
+    },
+    {
+     "text": "미국 Palisades 원전은 가동 중단 후 해체 단계에 있다가 재가동을 향해 한 걸음 나아갔다. 해체가 항상 최종 단계는 아니며, 전력 수요 증가가 퇴역 원전의 운명도 바꿀 수 있음을 보여준다.",
+     "refs": [
+      "13e214b1",
+      "ab7810d1"
+     ]
+    },
+    {
+     "text": "영국 NDA가 Trawsfynydd 혁신·비즈니스·기술 센터 유치 시도를 지원한다. 해체 부지를 지역 산업·인력 거점으로 재활용하려는 정책이다.",
+     "refs": [
+      "7ea26667"
+     ]
+    }
+   ]
+  },
+  {
+   "topic": "풍력 재활용",
+   "points": [
+    {
+     "text": "스페인 Perteagudo가 풍력단지 현장에서 GFRP 블레이드를 재활용하는 이동식 설비로 폐기물 지위 종료(end-of-waste) 인정을 받았다. 운송 부담이 큰 블레이드를 현장에서 처리할 수 있고 제도상 재활용 소재로 인정된다는 점이 의미 있다.",
+     "refs": [
+      "84783f50"
+     ]
+    },
+    {
+     "text": "독일에서 퇴역한 풍력 블레이드에서 발사(balsa) 목재를 추출해 단열재로 재활용하는 방법이 개발됐다. 유리섬유 외에 블레이드 코어 소재까지 회수하는 시도다.",
+     "refs": [
+      "8b41e2b2"
+     ]
+    }
+   ]
+  },
+  {
+   "topic": "유럽 에너지정책",
+   "points": [
+    {
+     "text": "EU가 전력망 규칙을 개정하고 에너지 가격을 낮추기 위한 합의에 도달했다. 망 보안을 에너지 네트워크의 중심에 두는 내용으로, EU의 에너지 인프라 문제를 뒤늦게 인정한 것이라는 평가가 나왔다.",
+     "refs": [
+      "f238c020",
+      "3d182566",
+      "57fc00a8"
+     ]
+    },
+    {
+     "text": "EU가 에너지 안보 체계를 개편하면서 겨울철 가스 저장 의무 규정을 폐기하기로 했다. 비축 의무 중심에서 다른 안보 수단으로 옮겨가는 정책 전환이다.",
+     "refs": [
+      "0ff2c7a7"
+     ]
+    },
+    {
+     "text": "EU에서 연간 기준으로 처음 전기차 등록이 휘발유차를 앞질렀다(Ember). 수송 전기화가 전력 수요와 계통 부담에 영향을 줄 수 있다.",
+     "refs": [
+      "855c9b34",
+      "408283ad",
+      "dd40fbdc"
+     ]
+    },
+    {
+     "text": "독일은 재생에너지 지원 제도 개편안 합의에 근접했고, Energy Community는 발칸 지역 재생전력의 EU 시장 진출 경로를 열었다. 재생에너지의 시장 통합과 지원 방식이 함께 바뀌는 흐름이다.",
+     "refs": [
+      "ca55e30b",
+      "9efbe05a"
+     ]
+    }
+   ]
+  },
+  {
+   "topic": "수전해",
+   "points": [
+    {
+     "text": "유럽수소은행 3차 경매 선정 프로젝트 9건 중 보조금 계약을 체결한 곳은 5건뿐이다. 낙찰과 실제 투자 확정 사이에 간극이 크다는 뜻으로, 수전해 사업의 경제성과 수요 확보 문제를 보여준다.",
+     "refs": [
+      "1b5a7f90"
+     ]
+    },
+    {
+     "text": "국내에서는 청정수소 발전의 경제성 확보에 시장제도와 공급망 구축이 관건이라는 논의가 있었고, 일본의 암모니아 발전 실증과 한국의 수전해 경제성 분석이 함께 다뤄졌다.",
+     "refs": [
+      "f7566d49",
+      "1c404606"
+     ]
+    },
+    {
+     "text": "독일 Zittau에서 수전해 폐열을 지역난방에 쓰는 시험이 진행되고 있다. 폐열 활용은 시스템 전체 효율과 경제성을 높일 수 있다.",
+     "refs": [
+      "3fdd396d"
+     ]
+    },
+    {
+     "text": "세종대 연구팀이 소결조제 없이 1200℃대에서 제조한 소재로 연료전지·수전해 양방향 고성능을 입증했다. 고체산화물 셀의 제조 공정을 단순화할 가능성이 있다.",
+     "refs": [
+      "207a7c28"
+     ]
+    }
+   ]
+  },
+  {
+   "topic": "CCUS",
+   "points": [
+    {
+     "text": "영국이 두 번째 탄소저장 라이선스 라운드에서 해상 CO2 저장 허가 5건을 부여했다. 약 85만 에이커 규모로, 노퍽 연안 탐사권도 포함됐다. 저장소 확보가 CCS 프로젝트 확대의 선행 조건이라는 점에서 의미가 있다.",
+     "refs": [
+      "c48a968f",
+      "815356d4",
+      "205edb51",
+      "88a34e90",
+      "a376a103",
+      "3eeb3f81"
+     ]
+    },
+    {
+     "text": "한국 기후부가 CCUS·CDR 감축 실적을 배출권거래제 외부사업으로 인정하고, 광물탄산화와 바이오차 등 4건을 신규 등록했다. 포집 실적이 배출권으로 연결돼 화력발전 등의 감축 수단으로 쓰일 수 있는 제도 기반이 생겼다.",
+     "refs": [
+      "37363d5e",
+      "271f2707",
+      "83f212dc"
+     ]
+    },
+    {
+     "text": "EU 집행위가 영구 탄소제거 구매 계약으로 1억 2000만 유로를 확보했다. 수요 측에서 제거 크레딧 시장을 키우려는 정책 신호다.",
+     "refs": [
+      "bfb37fb4"
+     ]
+    },
+    {
+     "text": "말레이시아가 CCS 확대 계획을 발표했고, 영국 Heidelberg Materials의 Padeswood CCS 프로젝트도 진척되고 있다. 지역 단위 CCS 허브와 산업 배출원 연계가 구체화되는 흐름이다.",
+     "refs": [
+      "d819fca1",
+      "5843556d"
+     ]
+    }
+   ]
+  },
+  {
+   "topic": "일본 수소·전력",
+   "points": [
+    {
+     "text": "일본 정부가 GX 실행회의에서 데이터센터 '우선 유도 지역'을 만들기로 했다. 발전소 부지 안팎도 상정하며, 5년간 10GW 이상 전력 수요에 대응하고 구체안은 연내 정리할 예정이다. 송전망이 빠듯한 상황에서 수요를 전력 공급지에 가까운 곳으로 유도하려는 입지 정책이다.",
+     "refs": [
+      "2c47ffd3",
+      "18ba7420",
+      "623ba6e3",
+      "2c2c444b",
+      "51caad34"
+     ]
+    },
+    {
+     "text": "한국은 한파와 대설이 겹치면 겨울 전력 수요가 96GW로 과거 최고치를 넘을 수 있다는 전망이 나왔다. 태양광 패널에 눈이 쌓이면 공급이 줄 수 있어 겨울철 수급 변동성이 커진다.",
+     "refs": [
+      "e7910b28",
+      "2485a952"
+     ]
+    },
+    {
+     "text": "태양광이 늘면서 계통 운영도 바뀌어, 한 해 330일을 특별 관리하는 상황이 됐다는 보도가 나왔다. 재생에너지 비중 확대가 운영 복잡도를 높이고 있다.",
+     "refs": [
+      "0307abd7"
+     ]
+    },
+    {
+     "text": "일본에서 보조금 없이 시장 수익만으로 운영하는 약 10MWh급 풀머천트 축전소(Pacifico Energy 4호)가 가동했다. 축전지가 시장 가격 신호만으로 사업이 되는 모델이 늘고 있다.",
+     "refs": [
+      "fd496226",
+      "b9099bb1"
+     ]
+    }
+   ]
+  }
+ ],
+ "watch": [
+  "BAAJA 시행 단계에서 송전 인허가 기간이 실제로 얼마나 줄어들고, 데이터센터 비용 부담이 요금 구조에 어떻게 반영되는지",
+  "CPO 확산 속도와 플러거블 광모듈·광 DSP 공급망의 재편 여부",
+  "일본이 연내 내놓을 데이터센터 우선 유도 지역의 구체안과 계통 접속 방식"
+ ],
+ "refs": {
+  "f678e86f": {
+   "s": "BigGo ファイナンス",
+   "u": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9vSjhZYXdHQ1RES2F5UmpOaldFYjh3MDJlWkFhdEtJR2dCUGxuQm9nR2IzNnc3T21ZVXVkZVBXbllsLUVPUlBPLXhwY2VJSWlpT2owX3A3TmNVNktYSzdXSi1QeXJNQldPLXBGLTAyM0t4TnZS?oc=5",
+   "t": "米議会、ビットコインマイナーとAIデータセンターに送電網コスト全額負担を義務付ける法案をトランプ大統領へ送付"
+  },
+  "623ba6e3": {
+   "s": "au Webポータル",
+   "u": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9JVWV0XzlOWFg5TDNGMEYxR1A0TGxleHlNN2JMNVBHN0haOG5uVzhGSmYtWDJISlA4Z2JXbTBFdS1VRDR5REJBY3g5OHF2QkNXb0ViazMxREdjM1pLZUhDS280V3UxWktaaEJhcXFB?oc=5",
+   "t": "AI向けデータセンター「優先誘導エリア」 発電所敷地内も想定 GX実行会議"
+  },
+  "671f8a41": {
+   "s": "BigGo ファイナンス",
+   "u": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1xMWh0OHNZN2c5ejFUdkk0SDA5Z0hKUXNNS2NUelRZaE0wX1h5TURhU0l2ZmE2MjE5VnZmalVRYm12V3piWm0yWk5FMi1oWWtjVEtYV0poRVp1RGtLRThRRDJ3VmlubHc0MmdhTm42dlVybHY3?oc=5",
+   "t": "SpaceXのメンフィスAI計算センター、TVA送電網に接続 マスク氏「約1ギガワットの電力追加」"
+  },
+  "11188fec": {
+   "s": "Yahoo!ニュース",
+   "u": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNN0Y0RURuZFlKMk8yWTFGOFQtd1BjWlVrUVR0dFJ0a3RsQXBXOVZBZ2UwU0w2aUREX0ZxeGxOODlmZzVjOHZIeFM1R0NBZGEzN1VQazdhdC1uZEVYeGdwcFdKa1RUNmdLQkdMeWFkdHctSjUyVXFzT0tGdE1OeVd6Q0tNb1R4bWxBWWphcnhB?oc=5",
+   "t": "データセンター送電網に約1.3兆円、ツケは住民にも。米国で見直し法案が可決 (ギズモード・ジャパン)"
+  },
+  "f4ece88d": {
+   "s": "SecNews.gr",
+   "u": "https://news.google.com/rss/articles/CBMie0FVX3lxTE03RU00OUdyNTNCYXllT0tmeGFpZXJHczc0dHp5QnVCMGVyMlJ4ZDJ3N1F1bk5INE9wOGRxSjhhaDFPeHFWeklUajRTSzNObzNpektJNFpQLUI2TVJQSVBxakM1d2hQODNCTXlUN3FQcW96b1dUZEh1OWpLYw?oc=5",
+   "t": "BAAJA: The law that accelerates Data Centers in the US"
+  },
+  "abb91b3c": {
+   "s": "네이버 프리미엄콘텐츠",
+   "u": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPdG5WMl9rYmRrZC1xd0d5a3R1ckI3MHZDN01TcExPSXN1YnhYcVoySzFwRTlZcjNVSnoxTHZLRE41R0lFWU1iTVdJMVBhbnJzMzI0UU5vQ0MwZGZpLXE4NUZvUnhfSlpLLW42Q3dzT2dwaDUtcUR4TjlOSm1WT09tWGpuTm96Vllz?oc=5",
+   "t": "효성중공업 | 3분기 매출 이연, 4분기 실적 회복의 조건"
+  },
+  "572e5448": {
+   "s": "AI타임스",
+   "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE91bkR6MTExTlBfVXlwZC1CRGRaVV9Gak13MzJoMnJmRUo1X0xfb01mQUtTY3FCZTdMODM1RkZJVEJzWXRqTlgzVzJicDRjaWIwbFVzUExwVk4xcjV0VkFETzcwaWRNcEFWaGc?oc=5",
+   "t": "K-전력기기, 미국 데이터센터 수주 랠리…케이블·부품까지 확대"
+  },
+  "fc4f313d": {
+   "s": "BigGo ファイナンス",
+   "u": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5HNEtaNFJkN3IyUXBRN1YtQkFfNUR2OUt2ZEcyN09UV3RIRkFMalpjbDV1NXdhY0hCbkZfODdoR05QbGJJOXZpbnItWGliQ3I1Ym9kejkwOUI1aEU3Q3gwZks2aUl4eE92RlpYVWo1UldnbTFY?oc=5",
+   "t": "米国の許認可法が上下両院を通過…送電網建設は10年→2年、K-電線業界に恩恵期待"
+  },
+  "a73241df": {
+   "s": "데일리한국",
+   "u": "https://news.google.com/rss/articles/CBMib0FVX3lxTE00UHZPRTJiR0lFWHF5dXJjUUEteXBlZjl6b1huTXpTUUFMR1J2bE94eWZvTVlHUkx4MnlTdDNDN1NXZzdlMHctRlV0bUNIYXlVMU9tZjdMMUNxdERHOGJSaDhVSU5hbHlnY3lWZ0lwVdIBc0FVX3lxTE1OUHRPQXFudU95eTA1Q0QwbmdNdXMzMjV3V0ZzLXlWRkRkWFJiLTBHM3BGWE1oQ21oSkF2bHFhanZHcVNLTU9uSGR2VmpvcTJFVUdEN0xXNjk4c0lPbGQ3X2tqNDN5S2FFeTI3a1lFSzRHQms?oc=5",
+   "t": "HD현대일렉트릭, 배전사업 성장 자신감…수주 호황에 투자 고삐"
+  },
+  "894e9fef": {
+   "s": "ИФЗ РАН",
+   "u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPZXNDVjdXc2JaQ1Q0TTNveloxcFdxbU1aQ0Njb2RnOWp0OFFrOVVHUDYxREpGN0YwTEdqVkZ0aTZ1blBRRnRLb19IQXdzenNJd1EtTXVUcVg5aGI0Uks5MDk1d3U2bnl1MmplSTVqMzFLZHJLU1ZRWkpaZTNsLUJDWQ?oc=5",
+   "t": "Why The Baaja Permitting Bill Actually Passed And What Changes Next"
+  },
+  "0b6c193b": {
+   "s": "Gizmodo",
+   "u": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBQemYyWkVKQ19jRzJ4clVkSXJHZTJQZDBPcm85MXZILUVpU2lRVXE1ZjBKaEZacFRfUERfTDZXbm84UWtLenlwMGJaazQxWWdadHhfN3F3NHQwV01wME54dUxNZWZMbUJscjZLT2NB?oc=5",
+   "t": "データセンター送電網に約1.3兆円、ツケは住民にも。米国で見直し法案が可決"
+  },
+  "1d0e9b54": {
+   "s": "머니투데이",
+   "u": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1icFJta1RHMS1waWdMMmtJS0gyQUhwbURZeHhEMDFZbFR2M0ozRG83ZTdiZjJLRTZ1WGtfdkN2REVXNTJIZmVyaVlXTDF1cVVyV0tBTEhsZzY5bHB3QTZISGppdzNmZDZNckhjOHVB0gFuQVVfeXFMTWJwUm1rVEcxLXBpZ0wya0lLSDJBSHBtRFl4eEQwMVlsVHYzSjNEbzdlN2JmMktFNnVYa192Q3ZERVc1MkhmZXJpWVdMMXVxVXJXS0FMSGxnNjlscHdBNkhIaml3M2ZkNk1ySGM4dUE?oc=5",
+   "t": "[오늘 이 종목] 북미 수주 사상 최대 '산일전기' · 스테이블코인 '갤럭시아머니트리'"
+  },
+  "1018776c": {
+   "s": "Bloomberg.com",
+   "u": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5TZDJ3WHo3SlV5dmpzMTFMZjNRZXkwTjNmRHhpUkdpWFc0NVNJTldjcTZuZHNjZ3M2ZlZkR0lBUjNBV0hHYXBGa0FPM2FhMlNzcUYtZFgtVTNRb0NKd0JwWEg1RXczRWZyUTJLdkJlc1VMcm1LU2RV?oc=5",
+   "t": "米下院、エネルギー事業の許認可改革法案を可決－データセンターや送電網の整備後押し、トランプ氏も支持"
+  },
+  "6474fef2": {
+   "s": "TIKR.com",
+   "u": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPRWpEM3FEYVlnYi1HdjlZd3RHVVZ0OWo3bDRHWE5IbnpHcU5wZzVFalN4QW5qZDQ3eVN2MGN2dl9DMUZiVnNCSzFhS3VaX0VmREx1TF9nX1FUVUhRZS1mb0t0ay1FSmUzc1JJdFU2Y3l0cG5hZUlrOXlEaHZQQVBBR2FlWG8wTnBYWjQ0TFd3ampzVkVsdmFtMEdyM2o3aDN3M1huTVEzbw?oc=5",
+   "t": "Musk Plugs Colossus 2 Into TVA at “Half a Megavolt.” Solaris Has a Big Problem"
+  },
+  "51caad34": {
+   "s": "재경일보",
+   "u": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE4zNUJsTFdSbk14LVZMMkRJb28tWmx1MVUtb01QTk0wZ0FZUXp1VWU5NVFaRFpIWGN5M1RWbngzT1R1UXRPSzh1a01Gc3gzb3FjTUhwNl8tYWxQSm1MN2QyMmphQQ?oc=5",
+   "t": "送電網が逼迫する日本、データセンター誘致へ電力を優先配分 : 国際 : 財経日報"
+  },
+  "7581a94c": {
+   "s": "디지털투데이",
+   "u": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNZFhIUHVqeWgxa1k2bnJzMGpYLW1yQlJEZWF5dEJWMWJsdzlUSEE1Tm9GUlZTRmdRY29kZlJQRTFseERCTDZDRnhyS0psTUFFQVMtMG56UjgzS3NsM01NbVZDM0cwODREX21TN19KOFRKTGhEMDNZYkYyRXY0RkJsYmtJRkhqY25GM3ZWX0hkQXMzMnBLdnEzanBjeUYzelM3cjNWdElBV3AzUGhtS3BFNS1lZmtscFZKaVliUmZGRTFpNnpseXBtMWhLU1czRWpw?oc=5",
+   "t": "米下院、データセンターに送電網増強費負担求める法案の審議入り手続き可決"
+  },
+  "0287c23b": {
+   "s": "BigGo ファイナンス",
+   "u": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBqdmtja0xxdC1paFlJMlczZXRMZDFva09TM2QzNXA2aWJHWndWdFJUWms0S3pYeko5V3FkXzBJU2FPNnBlWG14dlpQc1NPTkJhQWhOYjJyYzZ4YVFIZnlFWXYxSTFUWjBtcG82bXMxUlZra1hy?oc=5",
+   "t": "米下院、エネルギー審査改革法案を可決 データセンターが電力網コストを自己負担へ"
+  },
+  "bb9ed002": {
+   "s": "Pluang",
+   "u": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPWEF6LXNJaDRTb2FkNjNFTUNVNHRVNVU5czN3N0pTUTkyMzQ5YXFKdkt0NkpPNFBHMkpfenRlV0xYQzFMcDliR3BFc3EyQXhkc0txRFV1c1RpSFE4X0JEMEFjWkxLQld0a0poTGp0ckhwNEFVT0d5aWI1T0FvRm5pZklFZlR0eFU1bUE?oc=5",
+   "t": "Data center liquid cooling is forecast to grow ..."
+  },
+  "3d0e6909": {
+   "s": "Yahoo Finance",
+   "u": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOY2p2MFZVbmVOeU5vbzhVUmFoTE9pRG1sc09rTWM3eHp5VFBMekdjdkpXSTFhdy1hc0pzQXVqOE9XYURtOVVmemVUd2k5TUt2NUFHS2hwWm5qek5ESkF3cWNpLUxpZGNabk9PRHVNanJEb1QzNFdfUVVaWTh2S3FoYkw0UVI5aGljdXRnLUUzcjFzeUVqcWVIU2RxQndicTlx?oc=5",
+   "t": "Vertiv, Schneider Electric, nVent, CoolIT Systems and Boyd Lead the Data Center Liquid Cooling Market as It Heads to USD 25.80 Billion by 2035"
+  },
+  "4cf8defc": {
+   "s": "ET Datacenters",
+   "u": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOemNIM3R3bWxCU1FRVFFEWkdXQnFkR2ZQS2hlNG5RN1JoQm9YaEJiSC1YRkZpYmJWeHZRTVhMS21lREFrTHBXWmljOS12VU1HaV9reTBCbnhFLVBEbWJJYnRLXzF0Q0JXU3RzT1VZOXNVWkpwcjB3a3Vwc1praTNEMUlaNVhsOWF4VndQM2lYRkl0dDk2dWFGbGZ2UkVERjhJQUQ5WU5TNWFMS3dkQnpEOWs5eDN3Sk51eDVQSUwxUGZxSVpsekw5NG10blFDWGxPd3dja3BRQzJGTjhnc053aE9R0gHnAUFVX3lxTE10WDhuWVBKWTVObDl0UFFBWFc1NTFZekxOV0lZT05IRElaU29PVEhxYUNTSklDQVJYc3EyaEJLV2E3Z0pPb0dHMld1OVNfY0R5MVFMQ3YxdWhnazlmNEVTUDlPcFBrMmE3alhVbDdIaV95OUxXM01aanBmaVQtaXJOZlpQckVaQ295TXVoUTlqUUxuR2tqZXJFcWRjNXdYQ1dCUC0tSkx0cFVITlh6ZmFiMENvaDVyRkdUZmo4em9rZkxHVTVEVXlDV3k2SHNBWnFlaUwza2JLUjJFV2gyWVQ3WkFSQVd3OA?oc=5",
+   "t": "Europe's AI data center boom faces water resilience gap"
+  },
+  "edd3518f": {
+   "s": "Gasgoo",
+   "u": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOXzU4ZEdvSGJKQXVmR25tZ29sNEtZdHh1M0dnVFZ3UFN3U3RtMzBMcExRWHZQOHhieXh0TWdUVGJ2YkJwZFgwd2lQUVJaQThaRlR4SHktTk5QdU9sdDVJZ0gzWmVLcmR1RXBYQzNtS3pwY1VWN1QtbzVPdHFaVEFHMWQwWXYxT2ZyOG1kdndZa1ZyV2pHOVdFY2R4WWRUbjU1dGNzTmpIZlpvc1pDRm5sUk0xV0FFcVNlV1V5RF9fVXlfcW5lYnRmSmtrRm93MFZ2UUhzUlJTcw?oc=5",
+   "t": "Automotive Thermal Management Companies, Head to Data Centers for \"Side Business\""
+  },
+  "e94c4607": {
+   "s": "Manufacturing Today India",
+   "u": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9wYUd1andlbzByWlVuSTJwZ3FjNFY0bEU4T1pwQ2Fjc0hKMk1ISXB4LWVHUG9id1ZyQVRvamJha0VqT1FKeG1pZlFwZ1laYjhoU2pMSWZZOU5sRlpEN0hTdTQ5LVMyWU9LSU1JRHRB?oc=5",
+   "t": "Danfoss targets India’s growing AI data centre demand"
+  },
+  "4ec5781c": {
+   "s": "openPR.com",
+   "u": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPWVJaUi1ySHVHejZXc09vOVNhdEg4N2VnMzFUWThWSmdpZDctOWdzN0tNbFRXY1ZLNURhY3NtaGVFZkszcXVWMlFfWVhqV1JjcmNEeHZoTV9DLUxSODRhQkNIUGRNRFJDYjJsQTFkOV90WWV4MUluRS1CMUpRZUpwcjBXYVRxMktFeDVoZGtJN0lCYVJ6UDVqYnF3?oc=5",
+   "t": "Cooling Distribution Unit Market to Reach USD 6.08 Billion"
+  },
+  "063838ca": {
+   "s": "PR Newswire",
+   "u": "https://news.google.com/rss/articles/CBMi8AJBVV95cUxOdGh5VlozTDlCR3NTdjd6Nkhwdld0QUFjS0sxeThrdE9iWEVSbExsMXB4Sm1wVkZocVIxTl81YnlLQ2ppdEMycGo3SHlRbmhCeGJ2TkR0OXlYbmRuSmZWMTV0UDFLWmJBWGgzNUlkU2IxMS10bkZEcGUwVno4ZDBhdVQ5NTF6SUpNc004LVNzTWJfZEhzb2N1amY3YUlCbkVtRGFtRFdCeVVnZ3R4TXlKU2JYTXlSQ3VnOUwtNDBTNVhFT1lOVlFyeUJPMGtsVUNSbEk0eFBmaGtkRFZUcEJ5UGZTSmJpdTU2dnExa0x5b0Frcl91d0RneUMzdVQ5R0RGWjg4d3VfRHcwOXBPMWM1QlNkMTQ3bmNRekxkVjI0U1VBczdySGtESXZfTkhNY2ZTVWxGOTBjMlItWnFvLVM2Q0g0eGx3LWp4VHc3azhvRjNfRzM2Wm5TeVJ6N29LTjZUazFKd2lYaUhyZEY2UGxHcg?oc=5",
+   "t": "Data Center Cooling Market Size to Reach USD 54.4 Billion by 2034, Growing at 12.6% CAGR Driven by AI Infrastructure Expansion and Rising Demand for Energy-Efficient Cooling | Fortune Business Insights™"
+  },
+  "1773695d": {
+   "s": "매일경제",
+   "u": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE05LURjbzVfM3o3YldaeE43V19VWVpaVkZsMGhaYzBsbzUySW00MEp2VzV5LVViNFA5ME50RUF3SzJRYkdLNzYzSWZVX0h0TGRPN1V3?oc=5",
+   "t": "CLK Corporation Wins 100 Billion Won Chiller Contract for Gumi AI Data Center"
+  },
+  "307fc3b5": {
+   "s": "Machine Maker",
+   "u": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNd0hoYTJFWlFGRTg0a3pXNWlZbjl0ODUwX3NtVEdjVXpHYmRCeXIxUmtDVUo1VTNBb2J3VzBDSFhnX2VzVVRLTHMtd1FJNVRKcnptM3czWnVyYlJYd2RhLWdvN3FDU3hKWmoxc044Ukx2YmtiUlA1Mk9UZ015NUl6S0hsLURYRXFfZF9uNw?oc=5",
+   "t": "Danfoss Showcases AI Data Centre Cooling Solutions"
+  },
+  "2770a613": {
+   "s": "Indian Infrastructure Magazine",
+   "u": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPVzlYYnMtMTNQVWpWaXBUQ0JqUjY2VlY0R0Fuc0tMOEhWbHE2VE1GRFFzY2ZiQzJ0Z2w0QVF2R2wxcGVEc2V5Wnl5cG40Sy1HTmJxb29SaW9PNWxCU1pidGRMX3FhcGJHdUVPWWxkSFdxRWlnWFpmUWsyVkpUNTZsRjBVTWY0WWtZRDZYN3pOSnZDUFFiV0lqNm4tZnNkUXhRR29tSjBtQVZtZGtVWXZ0MnhYd09aUWZVcVNiQk0zV0Q2OGtRM0p1WmgwRm94SlFRTzV3MUZ1X1hxUWROSGg2d1RNVXh1N2gzcFNyQzVIbUQwOHJBb3Buc2lwQndmRFU?oc=5",
+   "t": "Schneider Electric and Veolia announce partnership to advance lifecycle services for data center liquid cooling"
+  },
+  "8212cad1": {
+   "s": "대한데일리",
+   "u": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBlV2J1V2ZzVXlNa1pnRUlOOWE2enRFNnZBLXYxZmNvUmdaRm1NVjJhaGhJQTNidFdxZDdScVlJQXpQdlJMSkJ1ZFJjaWdWUGpRTjFUVFJQMGlGeDFhY2JDRk9SVUJNdVhXZTUw?oc=5",
+   "t": "AI 열 식히는 삼성·LG…데이터센터 냉각 전쟁"
+  },
+  "599a5b6e": {
+   "s": "Passionate In Marketing",
+   "u": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPU2pzUEZMNDlvTkdTVUtJQlV4NUowU0RJXzE5R20yM2NZdW1SMnNFQkVuZFVORkt0UEdJMS1jT2V2dm91QWJ1c1FqampvUTU4YjdtZkl5TGcxNlFjX1RsNFZrRE1BTE5yZzh5c0dUN2IxNFp1QmlBa2ZpWUxyZkVOT0NPNDZTSWl4bUk4ZGpBektOeU1fQjVQeXdMYWx5ZjI1bzh5d2FrZDRKNW1jZzBMcXM0a0k5aDdCOFV4QS0xMEtRckNJNkJQZDNnRHpIY0FUemRfbGFHM3FzcmhHdF82eTRWZlBfLU1GbDhicmhra0ljYXdUT0lpU1JXdTZEQQ?oc=5",
+   "t": "Danfoss Showcases Advanced Cooling Solutions for AI Data"
+  },
+  "34f31969": {
+   "s": "BigGo Finance",
+   "u": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB6aWt0N05iSFdhTXRFVlpKS2RuOWV1MUl0dWxkQzh5THlCdDhiT0lfSkVHekx4bFMtYUQ5ZTlRTFNKazNSRWxnbVIyUVI4RlFoSU81eV8wQWs1LUhiRTFnMkZyNmhJVUhYUHhDN0YyYkRNWDRmMlE?oc=5",
+   "t": "Summit Insights Cuts Marvell to Hold, Warns Optical DSP Business Faces CPO Threat"
+  },
+  "2c6a59a0": {
+   "s": "TIKR.com",
+   "u": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOdHhySVVqUE91YTgxTHc0OFh1d05hQlZrVWp1RFNjLTdYR1dUejRSYWNiTi1pWS0xd3RSVW5UZjJBbHdLSjhqb2lzSURuV2MwRFZmaWNBTWd0TzMtekI1V0pWanNXY191ejNMd3JQd0tYYjFrLWxNdE16S3BRcmlRUmlsVUVYbEEzaGNDMTVSTjMzVUd3QVhWTjZlMHdwWEpicDJDdy1yOEt2RnRxZENYY09jZm9vQ1ZrcEJHLUZ2QWZSdXlYUmlRa0pRcWw1TlNXUTBJ?oc=5",
+   "t": "Summit Insights Just Downgraded Marvell, and It’s Not About the Earnings"
+  },
+  "15e13b04": {
+   "s": "Communications Today",
+   "u": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNd3hLNlVNXzhMYlVVa1NCc0tUU0ZtQTkwWWE4RHZsRnpRcS13clptd1RYSnp1eUpVVDJpRUYwWldPUDRSUjZiaTlTNHdsVVFwZlY2VFVlTTAwMmpjRlRVN1ZlMTRMVFpPaUM5eTFMVTFMMHZ1amk5OGhuUnlnekstWTNtMG0tbkpRd0E2dmVySERoNXh5LXQ1UE4wdmEteXRm?oc=5",
+   "t": "China ramps up optical chip investment amid data centre boom"
+  },
+  "4aabdacd": {
+   "s": "알파경제",
+   "u": "https://news.google.com/rss/articles/CBMibkFVX3lxTE51MzZwT3hLY3FtNnZTVW5vY2xSakNvSkpCS05ySHdjVWNOeFdiZEY1Rm9XY1l5OXpUeGJMZEw5VlJSR3labC1zOEpyeHlGb1lJN05ncW1sXy0zcWJodkc0OTJ6S3N4alRHS0hvMVln?oc=5",
+   "t": "거광과기(688167 SH), 광통신 부품 생산능력 확대…둥관 공장 월 400만개 목표"
+  },
+  "3121c1df": {
+   "s": "비즈월드",
+   "u": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBIU0UxMUM5SGhEQ3ljQ0N3dEdYV2hRSmpyYXY5b0M2bExoSEo4X1NNREdNd0lLUlVIb2tUYVBiT2JEcGtzUlBUNmtPTTJibHdtM2FodkcwbEE5LW5jeHFaeGpMZW1QaUdFOEVr?oc=5",
+   "t": "[단독] \"반도체 칩에 청색 레이저 집적\"…광통신·양자기술 소형화 길 열려"
+  },
+  "65117a03": {
+   "s": "openPR.com",
+   "u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPTEpUR1FqeEtweEJQdDlxUjl6ZnE3MERmNVM4UzdVQ0p3VzNzMEVmT1VDcmRUQlRXclFZNy1wQjRqNW1FOTBKVWlIaUsydHhrT2ZMbTg2a0E2WDE4N3lOQkYxY1RjZFVoa2hHRkpETF9uSXNHdzVZYXZxbld2WTd4U1pKUGI2NmdIVmc0ZXJUM2lXVXFVcFZPdnprb2lZdGpWU3c?oc=5",
+   "t": "Co-packaged Optics for AI Data Centers Market to Reach USD 18.34 Billion by 2033, Growing at 64.2% CAGR"
+  },
+  "df3f5ab2": {
+   "s": "TIKR.com",
+   "u": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQb0tidnkxQkJSZ211OVFaYVc5aGJacmpKUG9BTklBWkd0TlFtdFhFRGRQQ2IyU3JEUmFyUlJxTVFkbjFKSkRfZmF5WTZLRXhTaU9iVHJSa2ZnQ1FUQUZBWU1mQkFzdWF4TGcyNzgxWDRhalZJNFdHdFJjYjZTeFUwX0xoeGJudURHbDNqRnEwZTZrWUNvbkNTTGlDSm9sMTBRQjZaOWZYNFgxdw?oc=5",
+   "t": "Bloom Energy Just Gained 43% in a Week. Is SpaceX’s 4.3GW Plan Really That Good?"
+  },
+  "26e35e1c": {
+   "s": "TIKR.com",
+   "u": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQOURLRkZkX1JZNG9mcWxrVmpjengzRkM5S2lWMjFlaERtaFRrXzZLUFRDX0c0YjhVaW05cUI3Q0JVYXdhUjFPdWVSemV0ZndEZVFEUmtkMGdRT3BzaTFsTmJQS2pnTzA1WjlXWkJqZzUtUjNjVkZ1RjR6bm1XM2VLRk8zNW1PUUtiUTFGMlVEYkc1TXhjeUVGQ2hPdTJYbUU2Nnp6NmpQUXpqa1gzZVhhWnpPTUs2V0FSZ0ttdlFlN3poaEhIMmc?oc=5",
+   "t": "Musk Says Starbase Compute Power “Probably Reaches 8 to 10GW.” Bloom Energy’s 4.3GW Is Only the Start"
+  },
+  "ea887a5c": {
+   "s": "이지경제",
+   "u": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1QR0RmaWxNU0ZvNTIwTkhhczVJSUV3aXlVal9XUWlOeWJUWHhTWUlUcHB0WWdvOHVvem9YOVFHTWpuWkpaLV9WTVBQb0w2X2ttTGpTZ18tZ3Y0WmVNNmU1UnZZRWszSXh5VG1fZ2N3?oc=5",
+   "t": "[EZ 분석] 두산에너빌, 가스터빈 25기 수주…美 12기 ‘정비 매출’ 연결 관건"
+  },
+  "2d407036": {
+   "s": "TIKR.com",
+   "u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPdkI0eC03Z2k4NDRIVE02RkIzVjFhWjNjd2p6SVdndU82cWpHNVNIcTIzVlVmY3ZSeEtrUnNpTlpUMm1OYUd1eWRCaGtJdXJqYkkzenp5RUpRYng5bjk3QVZBcXpJSTV0MC1kSVByNXYtMVlfdHdqQU1MaDNfdFZ6RERudGNUYTJaNjRnYldXTWJadUIzb3dLdzNpMEVPSXF6ZlYw?oc=5",
+   "t": "Bloom Energy Soars 13% on SpaceX’s 4.3GW Data Center Plan: Musk Eyes “8 to 10GW”"
+  },
+  "8f9f7873": {
+   "s": "매일건설신문",
+   "u": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE1LUlllUDdBemtIakVybzB4UHFRdVNxYlNnM0c4NUxYSzBKUXlpRFY1UFBjQnFwUk9WeXJ0ZzRnTzEwbEE?oc=5",
+   "t": "에기평, ‘SMR 로봇활용 제작지원센터’ 첫삽"
+  },
+  "c62e2a91": {
+   "s": "인사이트N파워",
+   "u": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5sN0RxOXF6VlJxclRVM1ZVQ284SDc2QUc4ZHRiWnNVWTIyaFVnNU1hLUp0WWVZSVBsUEh4ZG85VWpILVJEbWRJZVhvVVJaeV8wa3M2RmN1RTVwN1dTY0RwQ19hYW1sdw?oc=5",
+   "t": "“가스터빈부터 EPC까지”…두산에너빌리티, 고양창릉복합 5400억원 수주"
+  },
+  "b722d499": {
+   "s": "EnergyNow.com",
+   "u": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQNG9NWHo3c3FtVHkzbmxwZVEwcnJpeElka3czUTlpbjJkZFBiYXZGN3dlYjhKZ1pPOE1rVlotMVFoaFNKVEljSldhek5sX09KU3lQRDFCNGdDU2taVVR2RTY5RjBvWldXQ045WTY5YlZxOENLejdibnJpUkg4eFhhcVNjX3A5TTd4c2N2M0VyaUJMX2trN2ZRdzBn?oc=5",
+   "t": "Siemens Energy CEO Sees Data Center Boom Lasting on Power Needs"
+  },
+  "6e9e2a7c": {
+   "s": "에너지안전신문",
+   "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB3aDRNUF9iSUVLY2RJQ2xJOHdXNy1IcHVfXzZQU1E5dDdMVG14eU9kTjJuVjNoYnN6NEpaZlFJZFRMc2M2T3hRODF0bC11aFVDa3Y5czdyR1hXREtTeVpNbUZ2R0M?oc=5",
+   "t": "북미 SMR·MMR 시장, 창원·경남 원전기업 4대 전략"
+  },
+  "13e214b1": {
+   "s": "Tomorrow's World Today",
+   "u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZUVBNC1wMnZVSnF3dTh0bF9hNlVpYlgzc0NHV2p6UHNibW9zOTlhckx1cWFHTEJhYmdNalo5R2lseUc2QTN6RkpIUi1RZlAtcU1ySUttamZOWjFrbjFNa1A2REFnX2RJQm9hT3IzY1loQ3NpWndNQ2h3LUlMUEwzM3o1VEpXWWhGakdwR3JINnU3QVk2QzJrU1lFelVfVlc0anZRZm9TUDdYblptWVE?oc=5",
+   "t": "Decommissioned Nuclear Plant Takes Historic Step Towards Restart"
+  },
+  "7ea26667": {
+   "s": "GOV.UK",
+   "u": "https://news.google.com/rss/articles/CBMingFBVV95cUxPOGNYcWpBTXRqa24ySUUzbTh4RHBhdEk3WWdWUVR3UmhvdVVlWWxubFpjSTRwc0NhTVNFSFhXVXVYeF9CNVFjVWZza2VMWDNZcEtBMnFSUGc0LXFPeFEwRVFVRnR6UEJkZzltQ194YWZzLTN2UmZjclA2em00am96a3E3cmhKT3NoUWZrYUJSZjlrX1hlSGd4RHI5WHdyZw?oc=5",
+   "t": "NDA supports Trawsfynydd Innovation, Business & Skills Centre bid"
+  },
+  "a0d97600": {
+   "s": "이뉴스투데이",
+   "u": "https://news.google.com/rss/articles/CBMidEFVX3lxTE90WEFxMWRBSWNmU0pRVWtxbXlaSEFWUF9VWWlLOXlsYjRNMmF4MHRXOFNWR0dKN2lwVUwxNmlQT1RSSXNQdHBleUpfZHpTNEF5NGRwdkt4UnNjdWlLY1hqc1BILTBsSGh0dlEzVzJRNzFBeTFC0gF0QVVfeXFMT3RYQXExZEFJY2ZTSlFVa3FteVpIQVZQX1VZaUs5eWxiNE0yYXgwdFc4U1ZHR0o3aXBVTDE2aVBPVFJJc1B0cGV5Sl9kelM0QXk0ZHB2S3hSc2N1aUtjWGpzUEgtMGxIaHR2UTNXMlE3MUF5MUI?oc=5",
+   "t": "두산·현대·대우, 고리 1호기 발판 ‘1000조 원전 해체’ 정조준"
+  },
+  "df618e2d": {
+   "s": "인사이트N파워",
+   "u": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBiajlLYUpMclpGOGpPX1ZFLTdRM0p2SXNQQktXZzQ4ZGZvMk8xUlFSZlpwNjZZaHg2aDJZUjZxSWdEZHRhR3lPcDdpcjl4ZmphQ2h0NFMtbi1uWXhXNG14dXQ3QkRPdw?oc=5",
+   "t": "IAEA, 핀란드 원자력 규제체계 개선 호평…방폐물 관리 후속과제 제시"
+  },
+  "d2d7b9c4": {
+   "s": "에너지안전신문",
+   "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0yMXNLNkhjdUdOdTBWQ25JRHJ4azZFNE9YMDFjNTBlZm1idjJiTk1KWWpCMG1zTVJkUEVmTmtJRXlGdlNoeENVU05YQzZuTU9YZ0lRSWhIVXh4RWVBUFRFWmYzbUg?oc=5",
+   "t": "방사성폐기물 부피 90% 감축…스웨덴 열분해 기술 주목"
+  },
+  "ab7810d1": {
+   "s": "Nuclear Engineering International",
+   "u": "https://news.google.com/rss/articles/CBMic0FVX3lxTE55bU5YLVJEWXBNek5SWXhpcGVJYlJkUEM3aWpOc0hHRDlzTnJxb3ZXRHN6eThlMTQ1bG5DenZRUVp6Rmo3Z2dGUGNHTHFhQzBnSHJhcTEzdWxLeU9vOUhFR2lVbE5ma2o4dFR4YVZPSlRneU0?oc=5",
+   "t": "Palisades moves towards restart"
+  },
+  "8b41e2b2": {
+   "s": "Inkorr",
+   "u": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNV2VFMVZOSXlraDFpS3dhdkhWSXh4aURkVHZ0aTFCOERRcWNiMXJYdUhkbS1vRURSaGM1VXpvcnB5SHUyQXdwMjI3Nm5hVUtwQ1JGcGpLNW9NOHNGcVp5bHpHRzgzZ1FxZFZhb2EtLVlUSzU4bm5ON1VFUW5RRlVZakhhcjV4Yk5KWncwbzBTRk1FWGRJRk1MRjRCVkh0cU50am1xUlBiYWM3WGtiUWhJRE1iTmFmbzV6VXItTnhfdi1mdHVtRnoxbdIBzgFBVV95cUxOTDNfaTB2bnJvcFpJM2o0QkJDaVNzaHRTemdhLU5FZHhVQlkzWmx0cFFQUmhsYXBjd2RpclRPMk1rZjRxclpsaHZQY0s2UnFiSmkycjkzRnZ5eElYbEtXNWZxZ0QybVVaZUZZdkJYZTFMTTZoLXVnQlJsTXRvNFpJaGVVazBydm9LcEZlYTJ3V0VhQ25sX1Y3Ym9VbkYtTHM1ZFZ3eUVXRXJkNi1MSjNXdXlFTTVhX1piRUtfTWxTQ2YweGNKSjBVTXh1aGh2QQ?oc=5",
+   "t": "Germany Pioneers Method to Extract Balsa Wood from Decommissioned Wind Turbine Blades for Insulation Use"
+  },
+  "84783f50": {
+   "s": "CompositesWorld",
+   "u": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOYUZsU3MtXzhnNDkxa3VrUmhtOHcxbTduQVNRTnM4dFh3b3JYQlVKXzM2ekc4QWZEWE1BMU9vMW5XSk81NFNieXdkY3M4NnBJU05oeFFUY2NEaUpmRVR4bEkyeHNURnBmTkJIVXp4RUw1cDB1VlZnYkIyZEFhaG9KUE5ReklQRWhUQXZ2ODd2QVFZaXEwcjMxbVM0bDd6dlNycWRjTTFnTnUwMExfSXl0bTJ5eHlkLWJ4VmhmUGNFa29sU21zMVJsb1E1NjMzMWVablE?oc=5",
+   "t": "Perteagudo Earns End-of-Waste Status With Mobile Unit That Recycles GFRP Blades at Wind Farm Sites"
+  },
+  "855c9b34": {
+   "s": "The Guardian",
+   "u": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOc2t6NzZYeHk4WjJ4NlYwTXQ0U3Ffc2ZwYno3Smp2M0FuVFZBSEhVX0hUZzFaUlk1RjgzaXB0RHAwRTlRRzRMSW9JRFdNZ0ZLS3p4WE9fOU53bWhFXzBpSVZ4NzBidDdOMkdKTFBKRnJmREVUWHlIQkEzTkdQMno3bUE0Sy12TnVncy1hV3VmQXNoMmc0YWVNQjVmV2g0WWZ6?oc=5",
+   "t": "EVs outsell petrol cars in EU over a full year for the first time"
+  },
+  "3d182566": {
+   "s": "EUobserver",
+   "u": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNVnotMTVWWVFTWk5TalZUYlZjNU9mMWVpSWxSbmlER25nTTdvM09FM3lqNWIyM3lfbER2VFlNOXd1NDlsdjFfUFJ1LXU1b3RweEdQOFg3N2Y0YVNGYkRRMEctUGRIN2F2X0w2Y1I2NHFuUElwcGc5WjFqX2pmbGVUOGZieGhXeVlMRHA3cVZ2MkNvRGVNX04tYw?oc=5",
+   "t": "New deal puts grid security at the heart of EU’s energy network"
+  },
+  "408283ad": {
+   "s": "Reporteri.net",
+   "u": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBnUm11bUNrOU1PczV1c3FESmpqUm51c0ZNYlV6TlJUaXhKUmFnX2RUbllHM2pDRDJFMUoxdjRpT3pHa2t0SkxVN0g0YWJ2UDUtUG9walJFbEtjLXlBek1hUktwdU9TNmU4SDlyRWZNOXc2d3ZEOUlvR0R1TE5sV2M?oc=5",
+   "t": "Electric cars outsell petrol cars in the EU for the first time"
+  },
+  "57fc00a8": {
+   "s": "EU Today",
+   "u": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1JNnh4TjBDUmhlUFhFOG9XZlNLRVZIMFA3Y292UFFZNGNHT2VBNVY1aHljZk9jdF9GSEpHTEtHOGlMRFFWNk0yenBmcWplbHBHZ2RuVG11dEdnV1Z1UmNMT0RfdEdwaVVRdWU2cVQtcFhIX2VPUmk1Q3c0OW9vQQ?oc=5",
+   "t": "Brussels Finally Recognises the EU’s Energy Infrastructure Problem"
+  },
+  "dd40fbdc": {
+   "s": "IndexBox",
+   "u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNcGt1MTFCSm1SdU5QQW5WVFJmZEdBeWd6cFZDQ0c3SVJpSXg2bnhrbjl6U1BTcU4zZmhyckFyRldub0RHMGwxNE1pYlZLS2N3bHplak9rbl9WZ2ZOZ3pjekpzcE54U3d5LU02a3Uxekw5RGhjc0gyblFFTlBfZGw5LUROU3dZc1RrV0wwZEtDdUViV3U0QVNkaTExMDA3WnF3amF3UDBlbzYxb0Ry?oc=5",
+   "t": "Electric cars edge ahead of petrol in EU registrations, Ember says - News and Statistics"
+  },
+  "f238c020": {
+   "s": "Global Banking & Finance Review",
+   "u": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQX1hDM242a0x4aGNibzJtelAxU2pFX21Ba29sQ01zYXZ6N3I1RVNtVWZBc2NsNldTT2hoM1hpdGh6MktDdTZvSzQzWVRHZU9CaVNmcVZiOHZzQmgwcXp4dXd6Z1lpTFIwdjFUR01ZOVZhUEpRWG0wS2FYeUR4WjRMYXJ5bkJqZ3RjNDF4eXg3UkdfU2UxVFNodHBIOEhZWEU?oc=5",
+   "t": "EU Strikes Deal to Revise Power Grid Rules and Cut Energy Prices"
+  },
+  "9efbe05a": {
+   "s": "IntelliNews",
+   "u": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNc0J4X2dxRjJpdUN6V1Zla1U0S2VvenJfck0xQjdEZ2tmSVN4RnhORDBNc3A4dVFmZG9nZUFfZjhzaXZCaWdzYlEzTjBNREpCekJwbWpTcXBGOHlpN04ydUo5NG40RGMtOFZDNnFTdnFMNHgzU0JsLXFYVTFOLXA3LVBLV1p6d0Jna0p2ZTdPSHgzdWVmNkxBS0Y0ZmNQZVo3Z0dMRGxfZVdLdGVraVcyd1JHdi1TUDV4MjVF?oc=5",
+   "t": "Energy Community opens route for Balkan renewable power to EU market"
+  },
+  "0ff2c7a7": {
+   "s": "POLITICO.eu",
+   "u": "https://news.google.com/rss/articles/CBMingFBVV95cUxPX1N4VzNxcG9PRk5uOUJ5dW9UeTlUd3pTSVkzMmg5dVRzeHF4STI2WWNrRFJnTFgydkZZUEFucnFMMTNGX2FvaDhJTHZPbGNBMnhCZ0VIbmI3Z3NkRXZfckpRZFowOFdZZVNEY0NJQTB3TGNxc1NNUW9QR09wMFBjMUU0N0tPZDlpT2FERXdyYVlWWEJFR05GeDhsaWdRQQ?oc=5",
+   "t": "EU abandons winter gas storage rules in energy security overhaul"
+  },
+  "ca55e30b": {
+   "s": "Clean Energy Wire",
+   "u": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZnpFZW1fZllkdHBldU1uRVRHc2pwS3hrMzlYYlh0and1ZE5EZ2Y2S2MtMzhia1lzLTg0UUdmVTBTRTY4RmVqZ3R4MFhUb1l3RkI5U01vZHQwenJpOVgzVlZsanNlUEVabHFHMzV0bGZMRHlUeFlRYk5Uc0lyQXpJRDFxNzJkM3JSYVRtTGROeHhPZngxN0NBVU9zdkhqenlveDBGTjl6Z0lFQQ?oc=5",
+   "t": "Q&A: Germany nears agreement on renewables support mechanism reforms"
+  },
+  "1b5a7f90": {
+   "s": "HydroNews",
+   "u": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNMVB6bTRqU29SVjhmR2NpUHZ5T3lkeTMtQWlLN05hOWY1V2MtVG8td3JFcUxubEdMTG5BMm4zN2hwY3FkOGVVMEV0bTdlQ0JNaWpyc1NzZXg4X3BHenN3aGd5aDJWOUVoc0h4a2ZXZGJtNWVwZ0hOUVRZVjd6TU5HaHRCbmc0VEYzTVh3ZGw0WUlFYUNYb0dscDBQeUpkX09wOF9nMDFSMHFnLWRGalA2NEthUERrYWE1cXAzaGxUcFBvVm54QWstVWJjNkJraXBGS2lHZVBGNzluVVJST3NOeQ?oc=5",
+   "t": "Of the nine winning projects from the European Hydrogen Bank’s third auction, only five have signed grant agreements"
+  },
+  "207a7c28": {
+   "s": "퍼블릭뉴스통신",
+   "u": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0wM1d5TXNOWUtBQU85dFB6T0h3cDQyWk1Sa0UyU1V4b1hFWmU5QnRtUXl0RUROclJxUlRORmZQdkR3V2J6aXc2dmRQR1VmRkJaOW1PZFJublFmbEpmRkxWWVRDTUVGRVowV2ZJ?oc=5",
+   "t": "소결조제 없이 1200°C대 제조 성공…세종대 박준영 교수 연구팀, 연료전지·수전해 양방향 고성능 입증"
+  },
+  "f7566d49": {
+   "s": "에너지타임즈",
+   "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE81WlliM25QRU9WVmpKV05HMkVBUG0zVC1tQWdwWXRMbGlLekJCQU00Qmd2MjBEUEVFbGN6YnJEa0t5VFVxd09RQ3JHMUVpRmhvSWNMdnFBQ3JpLWVZMGJCR1RnUmxhUEZOeFpoRg?oc=5",
+   "t": "청정수소 발전 경제성 확보…시장제도·공급망 구축 관건"
+  },
+  "1c404606": {
+   "s": "산업종합저널",
+   "u": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9MYTNLU2tXV2owb1RUYkU3Z0s2VzNxSFlSaHFyLW1SYXZSMlFqa05jMFRFM2dvcUJjZWdQM3N4ZVBGcDdqRFhNeGJCOTl0UHVNQl9B?oc=5",
+   "t": "청정수소 공급망 구축 논의…日 암모니아 발전 실증·韓 수전해 경제성 분석"
+  },
+  "3fdd396d": {
+   "s": "Quantum Commodity Intelligence",
+   "u": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQRTBSS2hmb0RPckxicEtVbXhDSzAzTXFEdFlHdmp6Ni1RNWN6TERfbkpGWXBlSW9mTWhUcFhURGlHT2VoWmJwVVNCemgxNGZXYWg0SERUUTMzMVE0M1BWV2d3VVdrZks4UjI2eTc4UVU5OHpqVFBvSEFjNzUwNFh2VWliZC1ZMzJnSGtqS3YwUnFITnpoSEt5eHdtazdOMUVYRmFvLUJZUHdRNFA2b2RlUVAyMlhGQUI0a3h6YVlBZWZvbGJoRGc?oc=5",
+   "t": "Germany's Zittau trials use of electrolyser waste heat for district heating"
+  },
+  "bfb37fb4": {
+   "s": "gasworld",
+   "u": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQUmxiZFp4WnJZbHIzekRvNmpWUjBId09YN0dvczg2bFExbGFsVnNYMnNReHFuaG96U2FlY3hkX3JSeHIyWEp1UFB0azRnN3U0dnFHSFN2SE42ZEZqYVNLR2FfUVhiUHltdnh1MlZfV3lvVjZtQlZoSlhZbEhhQXNHeWs2aVZ0Uy1uak84MGJFTUMtaUhxdTZjbVRqcEdzT1J2M0MzMnVvbC1VN2kweG9zTFE2UFU?oc=5",
+   "t": "EU Commission secures €120m in permanent carbon removal agreements"
+  },
+  "3eeb3f81": {
+   "s": "EDP24",
+   "u": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQT1ZUVno3NGw2QUVVYmo3RFRtX1R5WHFUb3NYT1lpcEJTSURLSV9pdlMxbGZ2WElQWjZYM3hCREltVzM2TTJTVmV4QTl0UXFKaUVHY1RpQVhUNVo5SmJMYU1wMmFEN1c2ZTdDNGlJOV9sR3BBYWotaUJZYWJIQi1PRW56REZmR1QwZXFldTZQR0N2YmM?oc=5",
+   "t": "Oil company behind Rosebank gets licence to explore carbon storage off Norfolk coast"
+  },
+  "37363d5e": {
+   "s": "기후에너지경제",
+   "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE94MTJCOG14dWlWT2xYbVNQM3VNLW9YTkZpS0lFb201cWhRNldwdEttRWg5bWFqX182MFpORGp4RWR6c2diRl90Tl93c2hSQmhxM3N3UGxVN05WckpnU1h0YzdJamM?oc=5",
+   "t": "탄소 포집·활용·저장 및 제거(CCUS·CDR) 실적 배출권거래제 활용 가능해진다"
+  },
+  "d819fca1": {
+   "s": "Pinsent Masons",
+   "u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNZ1ZEQVJqMGQ0akFhNWtRWldseFduUXJpZXFZRFc0U2QtWmo0ZVJiYm1WOWNVTTUtSy1pbGVSR1BMUUF1eTJ5bEV4akxDcW9HZWRPdVpiOFRoQnQxRkFrTUdJeXpueTdiMjU2Um54M1RocjVKVHNnNzgxRmFsZVo3R1E5cklMNzZrbEotRWdBZjhBTGlkNmRjNmVDTDN6QW1UdXJqSkxBN2F2ZUFi?oc=5",
+   "t": "Malaysia publishes plans for increased carbon capture and storage"
+  },
+  "5843556d": {
+   "s": "theenergyst.com",
+   "u": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNUWJXMzA1SFVyck5DV24xaGdnOTg5RWJfdFFzS1dVdGV5X3VHNjhuYVNDQlg4VV8xOUE4TmlNazFmc3ZrRDNaOTFoU3Zna2ZjRHMwdjJlLVRPRk5vMm5fejVmV01JYVVwMlVCS0xHVThzUzFIX1dJaTZzVnJETVlVN1hJTHZCNzkxQWQ4N2VZck8?oc=5",
+   "t": "Heidelberg Materials’ landmark Padeswood CCS project gains pace"
+  },
+  "c48a968f": {
+   "s": "Offshore Engineer Magazine",
+   "u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQd3Q2N3cxWnctZE9DQzF4QXI1Q1BhV1BEMkY2ZnBVenlOTVNXdDFzeWw4NFNGZmkya1MxaXVMajV2UFBLX1FxNXdBZVB4SE5BNU00X0dPUFJVQ2ptbW5hTjhpMW5pZEJOcFNYeXJ4ZkZLME9UWmxzUmxQcWFvNGJyeWFjdGNoVzZTNEhFcmdwelBZekRPb2NUUzEycTZZZHgzck9XcndHUlNoSjdK?oc=5",
+   "t": "UK Offers Five Offshore Carbon Storage Licenses Covering 850,000 Acres"
+  },
+  "271f2707": {
+   "s": "kjtimes",
+   "u": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8ycUFLV1E1Wkt6VkFQcjR4dEQ5eG5MZmctQ3BUNzE4ZDBueXNfZGdUUllkUTQ5b3BGMkZzTTlBUEFVN1BvZ0x6a2V1SGJVY09vUVBkZHJHTVZqUVdLODlJ?oc=5",
+   "t": "기후부, CCUS·CDR 감축실적 배출권거래제 외부사업서 인정…광물탄산화·바이오차 등 4건 신규 등록"
+  },
+  "815356d4": {
+   "s": "Offshore Energy",
+   "u": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQRC1fMGVOd19EVThEeUlLekxFc1pNSXpnNEtHX2ZiMGFiUE1NVEM4NEQzVTczZGs1S3JNX1gwQXRYcnpsT29ua3VwWjhkNmNuZkdkLWhGeW15TUt6X05rWGc5Wmc3cnFKbUJvcDgzTkpBVm5tdFpudEZEeXpXVmlDX2pfT0J2MkNTc3JOelFib1JkS0VSNFZWOGJsZ0Yzd3pOT1VEa1JWNEo?oc=5",
+   "t": "UK's second carbon storage licensing round yields three winners"
+  },
+  "83f212dc": {
+   "s": "기후에너지데이터뱅크",
+   "u": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB2bzlGRTNLcDctUTltc0gwX3NoUC0zaXRjR00zdFMwc0pMdTNuX0dpYmI0cGx4WnRBOVFKUTVIcUE5R2Q1TkUyY3VvdmZVVDRKNEhCdW14Ym95QmVubWc?oc=5",
+   "t": "탄소포집 배출권 실적 인정…AI 시대 화력발전 탄소감축 대안 부상"
+  },
+  "205edb51": {
+   "s": "Traders Union",
+   "u": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNTldBN0JITEthWjJmWlppeWMzRXIxZHFSMjNpNklSZW5hVzF2Y3lqLVlSLUpSQ19KM0dqT1hIZUhnZ0VQc3RCVWVoTHlhNlZGNU9pWndfejVmVXlRMDFxbkhGdUd6MXdtYlZhcjE1S25LTHlaVU1rdjhXS0VVczI0VDU3STAyTzRwZndtSjlwVmItbzZhckE?oc=5",
+   "t": "Britain awards five offshore CO2 storage licences in carbon capture push"
+  },
+  "88a34e90": {
+   "s": "Upstream Online",
+   "u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOUnk2NmMtME84dExUeWgzN3k5Ri16dDh3OXNydkMtY196MDdBck5BN0ZVeUFLTG1IU1JCdzJJT3NJdXZFUWhNcFZLb2lMOXBTQUhNa3Z2bnpvOVRrNkdMUlZGNjd5UFlqSUg2aGhsTUZlV0FDbUN5VTgySEZZUHdERURzNHM3elNNM2lCWjVXNlF3cEM2MWNHZ09WaWtWS2FORmc?oc=5",
+   "t": "UK awards 5 new carbon storage licences"
+  },
+  "a376a103": {
+   "s": "Global Banking & Finance Review",
+   "u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOR1JhbTdpYWFrdkF6Y3FDNmphT2dZYk5nb292NlU4N0tHWm5PUUpwdzI3NWJJTmFRT2pSV2c3aWVYOS1pY2ZxdHQ1RXhPUS14VHpObWR0aG50YTA1QkhpalRCTjd5TFRicENtMUZ6bUJaQXFjaGI4NGVEa2xpV2VYYm9WOEJqN0tZTmJXTTdVV3JiaWxGaW1N?oc=5",
+   "t": "Britain Grants 5 Offshore Carbon Capture and Storage Licences"
+  },
+  "2c47ffd3": {
+   "s": "BigGo ファイナンス",
+   "u": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9ucWxLYnVwdWpNR0FqbDJYTnRqMlZPdW1CYVFWbVdVOXFOTW9XRFhIQV9DWkRpcGUtMnpOU1VMMWNTUUxYSFJDT0Zna3ZzOGRlcEpPcWoxMFkzTm1SUnRTQW9YMWRnWEU0WlR6X1NoeDZxSXNX?oc=5",
+   "t": "政府、AI向けデータセンターに「優先誘導エリア」 5年で10ギガワット超の電力需要に対応"
+  },
+  "18ba7420": {
+   "s": "産経ニュース",
+   "u": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNQnVyS0Z0R2pJMmU1Wks4T2toNDdDNFp1dDI2dGMydU5MZDdhbTY3c294SXV4VEJWT0s4MWd5ekt5dEtIRGdhZ25wWEV2N2VsSWhqeVFOTEtzNlJOWVkzUG9MbnZVZEJ3bkJkVHoxdU1Selo2UkxqTDBZaGVaTmZVcFJsR2xqbWlkMEZwVg?oc=5",
+   "t": "発電所近くなどにDC「優先誘導エリア」創設 電力需要増に対応 年内に具体策取りまとめ"
+  },
+  "2c2c444b": {
+   "s": "産経ニュース",
+   "u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOWklCbmFqc0lJaktNOHNFcmZQWXR2MzhPeVNNaXUzelpKTjNybEY2SlZZekpyWDZSMEs5UzFvbFo5QVk3bWZOMVhjYkhHTlRkZlRsZ2Q1dXZvcWlYbXVFdFA5TlJtYzZBdnBGTDN0dUlxczFLY19QQWc4RDJSaVljMHJQTWxVX0FEYzE1SlFvOU9abkJLRW5fLUYtREhXX01uUHc?oc=5",
+   "t": "首相官邸で開かれたGX実行会議＝12月2日午後"
+  },
+  "0307abd7": {
+   "s": "조선일보",
+   "u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQc2hMbTA5dm1YSjJkRFJRVUkxSnJrbG9RMnhpVS1Ed1JIeDRERHVkbWZTRkduVlBrYUdvbzVIRHdQNkIxYUtvZ1BnQ3p3aWpyVk85WUo5Mzg1R0U5WEV2Sl9HT1VnLXRnX3prbFZjX0NmckJfM1hSZmNjQU5VLVRxUw?oc=5",
+   "t": "1年のうち330日が特別管理…太陽光が変えた電力網運用"
+  },
+  "2485a952": {
+   "s": "조선일보",
+   "u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNbTVuaC1sOUUyQVpib1pMLVktUlh6MDJMbG42VURBS0tnRndaT2lEUnNfaWthVmRRc3BoVW9QY0M4MnFpZ0Z1UndWT081Ym1QM3A4U1lBNEJGRjM4MnRNNXRZa0V2ZjVvNUluN1RZSTZDTEN2bUVocE1SQWstMkliTA?oc=5",
+   "t": "寒波で太陽光パネルに積雪なら…電力需要、冬の過去最高超えも"
+  },
+  "e7910b28": {
+   "s": "BigGo ファイナンス",
+   "u": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1rcmZ3TWdCemhsbkZFWWU1c2RMWG9lNEZoTjFwalRXQWQzX0hpcE8ySWhZWjdBZ2NNc3NEN1VaOWtYRV9LTFBXV2I1enRiVEtxZ3E3bXN6X1lodXBYdG5RUFIyX1AtTGJ5TDFXRkktemxUVGM4?oc=5",
+   "t": "韓国、寒波・大雪重なれば冬の電力需要96GW…過去最高を超える見通し"
+  },
+  "fd496226": {
+   "s": "ライブドアニュース",
+   "u": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1QV3NPSFlGTGp0T2h0QUZ2RE9OYmFjc3I4WWxIX2ZUTmRwZjl3M3UtblE4UWtwNjdQVnNNZ3NsYktDWjB1YlB1VVZldGpjaTdLNjltdWlrOHV4Z2RYY2lB?oc=5",
+   "t": "補助金に頼らず市場で稼働、約10MWhのフルマーチャント型蓄電所！パシフィコ・エナジー下厚崎蓄電池プロジェクト"
+  },
+  "b9099bb1": {
+   "s": "ニコニコニュース",
+   "u": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBLaU9YT2lCQkR6ZEI1ZXZIMHdWMzU3eF9IeFNZbE9VNkdoa19hRkZ2NmxmeE5qbkRhcGdsbXNzbFljcVRUcm9wWUI3cWk1Rmp6aFJEbjBnbEdINHoxQ0N2ZG5OVDZiem5hd2tCa181Zw?oc=5",
+   "t": "パシフィコ・エナジー、4号となるフルマーチャント型蓄電所が稼働"
+  }
+ }
+}
