@@ -1,0 +1,591 @@
+{
+ "date": "2026-12-18",
+ "generated_at": "2026-12-18T07:21+09:00",
+ "n_news": 139,
+ "fallback": null,
+ "top3": [
+  "미국 PJM이 2027년부터 정전 위험이 커진다고 경고하며, 필요하면 데이터센터 송전을 먼저 끊을 권한을 요구했다.",
+  "한국 전력기기 업계는 수주잔고가 수십조 원 규모로 쌓였지만, 미국 데이터센터 자금 조달이 막혀 2GW급 공사가 멈추는 사례가 나왔다.",
+  "한국 시민 공론 결과는 2040년 원전 비중 30~50%를 권고했고, AI 데이터센터발 전력 수요 증가가 에너지믹스 논의의 핵심 배경이 됐다."
+ ],
+ "sections": [
+  {
+   "topic": "전력·그리드",
+   "points": [
+    {
+     "text": "PJM이 2027년부터 정전 위험이 커진다고 경고하고, 비상시 데이터센터 송전을 먼저 차단할 권한을 요구했다. 대형 부하의 접속 조건이 '상시 공급'에서 '감축 가능한 부하'로 바뀔 수 있다는 신호다.",
+     "refs": [
+      "ad5148f4"
+     ]
+    },
+    {
+     "text": "한국 변압기·배전기기 업체들은 수주잔고가 크게 쌓이고 한·미 생산거점 증설에 나서는 등 전력망 병목 국면의 중심에 있다. 다만 미국 데이터센터의 자금 조달 경색으로 2GW급 공사가 중단된 사례가 있어, 수요뿐 아니라 프로젝트 금융도 수주 실현의 변수가 됐다.",
+     "refs": [
+      "9c72be95",
+      "291b39b4",
+      "5fa4ca57",
+      "2643ee80",
+      "def25fbc"
+     ]
+    },
+    {
+     "text": "NVIDIA 등 3개 사가 AI 데이터센터 전력설비 도입 기간을 최대 50% 줄이는 새 설계를 내놓았다. 설비 납기와 시공 기간이 AI 인프라 확장의 병목이라, 설계 표준화·모듈화가 속도를 좌우하는 방향이다.",
+     "refs": [
+      "d94ba5aa"
+     ]
+    },
+    {
+     "text": "중국이 디스프로슘 등 중희토류 수출로 일본을 압박하며 일본행 출하도 멈췄다. 고성능 자석에 쓰이는 소재라 전동기·발전기 등 전력·전기기기 공급망의 지정학 리스크로 이어질 수 있다.",
+     "refs": [
+      "a009d9b6"
+     ]
+    }
+   ]
+  },
+  {
+   "topic": "데이터센터 냉각",
+   "points": [
+    {
+     "text": "AI 데이터센터 확산으로 액체냉각과 에너지 효율 수요가 커지고 있고, 액체냉각 탱크 업체는 하반기 매출이 두 배로 늘 수 있다고 전망했다. 공랭의 한계가 드러나며 액침·직접 액체냉각이 선택지에서 기본 사양으로 옮겨가고 있다.",
+     "refs": [
+      "459dfc68",
+      "91da219f"
+     ]
+    },
+    {
+     "text": "Amazon과 CDM Smith는 미시시피 데이터센터 냉각수를 100% 재생수로 충당하는 계획을 진행 중이다. 냉각수 확보가 입지와 인허가의 제약이 되면서 물 재이용이 설계 단계의 필수 요건이 되고 있다.",
+     "refs": [
+      "7ae5e3ae"
+     ]
+    },
+    {
+     "text": "Dell'Oro는 데이터센터 물리 인프라(전력·냉각 등) 시장이 전년 대비 39% 성장했다고 집계했다. AI 서버 밀도가 높아지면서 서버 외 전력·열관리 설비로 투자가 빠르게 번지고 있음을 보여준다.",
+     "refs": [
+      "3cee382b"
+     ]
+    }
+   ]
+  },
+  {
+   "topic": "광통신",
+   "points": [
+    {
+     "text": "AI의 다음 병목은 연산이 아니라 데이터 이동이라는 진단이 나오고, 이에 따라 NPO·CPO 같은 광 인터커넥트가 데이터센터의 핵심 기술로 주목받고 있다. 전기 배선의 대역폭·전력 한계를 광 연결이 대체하는 흐름이다.",
+     "refs": [
+      "305725c1",
+      "e9bb1200",
+      "1db03206"
+     ]
+    },
+    {
+     "text": "GlobalFoundries가 광 인터커넥트 개발을 위해 3억 달러를 확보했고, Amazon과 ST마이크로가 데이터센터 광연결 협력에 나섰다. 파운드리와 하이퍼스케일러가 광 부품 공급망에 직접 참여하는 구도가 뚜렷해지고 있다.",
+     "refs": [
+      "f5ffc741",
+      "0008bc46"
+     ]
+    },
+    {
+     "text": "MaxLinear는 광 부문 수요가 예상을 웃돌아 2028년까지 주문이 이어진다고 밝혔다. 광 모듈 구성 부품의 수요 가시성이 길어지고 있다는 신호다.",
+     "refs": [
+      "ac4eb5ba"
+     ]
+    }
+   ]
+  },
+  {
+   "topic": "가스터빈·발전",
+   "points": [
+    {
+     "text": "미국 AI 데이터센터 전력난 속에 가스발전과 SMR을 결합하는 방식이 확산되고 있으며, X-energy도 데이터센터용 SMR 사업을 추진한다. 가스는 단기 공급, SMR은 중장기 무탄소 전원이라는 역할 분담이 형성되는 모습이다.",
+     "refs": [
+      "ba27e467",
+      "6fb110c6"
+     ]
+    },
+    {
+     "text": "두산에너빌리티의 수주잔고가 1년 새 10조 원 늘어 27조 원에 육박했다. 가스터빈·원전 기자재의 장기 공급 여력이 글로벌 전력 인프라의 병목 요인임을 보여주는 사례다.",
+     "refs": [
+      "96652113"
+     ]
+    },
+    {
+     "text": "AI 데이터센터용 가스터빈 주문이 Velo3D 등에서 나왔고, Capstone은 뉴멕시코에서 2MW급 가스터빈을 추가 수주했다. 대형 터빈 납기가 길어지자 소형·분산형 현장 발전이 대안으로 부상한다.",
+     "refs": [
+      "61c3fd32",
+      "419493e3",
+      "d0a136b1"
+     ]
+    },
+    {
+     "text": "한국주강이 약 1000억 원 규모의 단조용 잉곳을 수주했다. 터빈·원전 핵심 부품의 소재 단계에서도 수요가 늘고 있음을 보여준다.",
+     "refs": [
+      "5a0ac8ef"
+     ]
+    }
+   ]
+  },
+  {
+   "topic": "원전 해체",
+   "points": [
+    {
+     "text": "경주에 국내 유일의 중수로해체연구소가 문을 열었고, 원전 해체 로봇실증센터도 착공했다. 연구·실증·처리까지 해체 전 주기 기반을 갖춰 월성 중수로 해체를 포함한 국내 해체산업의 거점을 만들겠다는 구상이다.",
+     "refs": [
+      "aa2eb6c1",
+      "718aece7",
+      "c0724b45",
+      "c8da39d9",
+      "96b8622b",
+      "f4e2c6ad"
+     ]
+    },
+    {
+     "text": "영국 서부 컴브리아에서는 141억 파운드가 아닌 1,410만 파운드 규모의 혁신 허브 시공사가 선정됐고, 원자력 배관 막힘 문제 해결을 위한 소액 과제 5건이 지원을 받았다. 해체 현장의 구체적 기술 문제를 공모로 해결하려는 접근이다.",
+     "refs": [
+      "92b2b485",
+      "cd8f23ed"
+     ]
+    }
+   ]
+  },
+  {
+   "topic": "풍력 재활용",
+   "points": [
+    {
+     "text": "WindEurope은 EU의 풍력 터빈 폐기물 관련 계획이 불필요한 비용과 행정 부담을 만든다며 이의를 제기했다. 순환경제법에서 블레이드 등 복합소재 처리 의무를 어떻게 설계하느냐가 업계 비용 구조를 좌우할 전망이다.",
+     "refs": [
+      "be03f6ab",
+      "a9e3f107"
+     ]
+    },
+    {
+     "text": "일본 돗토리 고토우라의 화재 풍력발전소는 풍차 해체가 17일 끝났다. 사고 설비의 해체·폐기물 처리가 현장 과제로 나타난 사례다.",
+     "refs": [
+      "17f06489"
+     ]
+    }
+   ]
+  },
+  {
+   "topic": "유럽 에너지정책",
+   "points": [
+    {
+     "text": "EU 탄소시장 수익이 27.2억 유로 규모의 청정에너지 투자 재원으로 쓰인다. 배출권 수익을 투자로 되돌리는 구조가 유럽 에너지 전환 자금의 주축임을 다시 보여준다.",
+     "refs": [
+      "29e25df9"
+     ]
+    },
+    {
+     "text": "유럽 배터리 저장 구축이 빨라지고 있다. EnBW는 독일 옛 원전 부지에 2.7GWh 저장설비를 짓고, 영국 Rehlko 프로젝트는 1GWh에 근접했으며, 독일·폴란드·프랑스에서 400MW 이상의 오프테이크가 체결됐다. 기존 계통 접속점을 재활용하고 장기 계약으로 수익을 확보하는 방식이 정착되는 흐름이다.",
+     "refs": [
+      "2c382f5e",
+      "78aa9873",
+      "086ce50c"
+     ]
+    },
+    {
+     "text": "폴란드는 이번 겨울 가스와 석탄 물량은 충분하지만 가격 변동성은 계속된다. 공급 안보와 가격 안정이 별개의 문제임을 보여준다.",
+     "refs": [
+      "70554b86"
+     ]
+    },
+    {
+     "text": "에너지 부문에 새로운 사이버보안 요건이 도입된다. 분산전원과 저장설비가 늘수록 보안 인증이 시장 진입 조건으로 굳어진다.",
+     "refs": [
+      "8cf4e44d"
+     ]
+    }
+   ]
+  },
+  {
+   "topic": "수전해",
+   "points": [
+    {
+     "text": "Electric Hydrogen이 스페인 Reolum의 재생연료 프로젝트에 200MW급 전해조를 공급하기로 했다. 대형 전해조 계약이 수소 자체보다 e-연료 등 하류 프로젝트와 묶여 나오는 경향이 보인다.",
+     "refs": [
+      "4357ddef"
+     ]
+    },
+    {
+     "text": "Electrogenos는 백금을 쓰지 않는 그린수소 전해조를 위해 730만 달러를 유치했다. 귀금속 의존도를 낮추는 것이 전해조 비용과 공급망의 기술 과제다. 캐나다 앨버타에서는 Next Hydrogen과 IEPS가 그린수소 프로젝트 협력을 시작했다.",
+     "refs": [
+      "52ceacf4",
+      "9b3a6245"
+     ]
+    }
+   ]
+  },
+  {
+   "topic": "CCUS",
+   "points": [
+    {
+     "text": "캐나다에서 탄소포집시설이 지진의 원인으로 지목되며 에드먼턴까지 위험이 확대될 수 있다는 우려가 나왔다. 지하 저장·주입의 유발지진 리스크가 인허가와 사회적 수용성의 핵심 변수가 될 수 있다.",
+     "refs": [
+      "4242d92f"
+     ]
+    },
+    {
+     "text": "CO₂ 수송과 저장 설비의 기술 문제를 해결하려는 시도가 이어진다. 크레아틴으로 수송관을 막는 하이드레이트를 억제하는 연구가 나왔고, JFE테크노리서치는 CCS 설비의 설계·재료 선정을 위한 고압 부식 평가 서비스를 확대했다.",
+     "refs": [
+      "ef12af47",
+      "238f3dc2"
+     ]
+    },
+    {
+     "text": "밀양시가 국비 100억 원을 확보해 CCUS 성능검증·상용화 지원센터를 유치했다. 한편 원광대 연구팀은 미생물로 CO₂를 저장하는 시멘트 복합체를 개발했다. 실증 인프라와 활용형 소재 양쪽에서 국내 기반이 넓어지고 있다.",
+     "refs": [
+      "a5404cdf",
+      "a405acb9"
+     ]
+    }
+   ]
+  },
+  {
+   "topic": "일본 수소·전력",
+   "points": [
+    {
+     "text": "한국 공론화 결과 2040년 원전 비중을 30~50%로 하라는 권고가 나왔고, 시민 약 80%는 원전을 줄이면 안 된다고 답했다. 권고를 따르려면 대형 원전을 10기 더 지어야 한다는 계산도 나와, AI 데이터센터발 수요 증가가 원전 신설 논의의 배경이 됐다.",
+     "refs": [
+      "f7b1c083",
+      "3500712f",
+      "8403a83b",
+      "a2d8e74a"
+     ]
+    },
+    {
+     "text": "한국 기후에너지환경부 장관은 암모니아 혼소가 핵심 해법이라 할 수 없다며 재생에너지 중심으로 전환하겠다고 밝혔다. 석탄 암모니아 혼소를 탈탄소 수단으로 삼는 일본과 다른 방향이다.",
+     "refs": [
+      "afbdfa57"
+     ]
+    },
+    {
+     "text": "일본 홋카이도전력은 도마리 원전 재가동 목표를 내년 가능한 한 이른 시기로 유지했고, 부족했던 방화설비도 규제 심사에서 대체로 받아들여졌다. 대만 행정원은 환경기본법 개정안을 가결해 탈원전 문구를 넷제로 목표로 바꾸었다. 아시아 각국에서 원전의 위상이 다시 조정되고 있다.",
+     "refs": [
+      "a55b7134",
+      "5f189741",
+      "7a6d2a91"
+     ]
+    },
+    {
+     "text": "일본에서는 계통용 축전지를 운영하는 애그리게이션 플랫폼 도입과 태양광 병설 축전지의 최적 운용 업무 수탁이 이어진다. 변동 재생에너지 확대가 축전지 운용 소프트웨어 시장을 키우고 있다.",
+     "refs": [
+      "a50ef96c",
+      "a9580256",
+      "221448b0"
+     ]
+    }
+   ]
+  }
+ ],
+ "watch": [
+  "PJM의 데이터센터 선차단 권한 요구가 규제 당국에 어떻게 받아들여지고, 대형 부하 접속 조건이 바뀌는지.",
+  "미국 데이터센터 프로젝트 금융 경색이 전력기기·터빈 수주의 실제 매출 전환 속도에 미치는 영향.",
+  "한국의 2040년 원전 비중 권고가 실제 전력수급계획에 반영되는 방식과 CPO·NPO 광 인터커넥트의 상용 확산 속도."
+ ],
+ "refs": {
+  "9c72be95": {
+   "s": "글로벌이코노믹",
+   "u": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQX21rUmxwbk1VZi1KVXdORHF3Wk1Hdy1tXzFIQ080Yk8xYUJrdXZmbFRycWhlWFZXaDJ1NlNXeEEwMGc5Y2Itc2tOVE5qUUNONDJTUEtEQjJGVjMtREhWeFZOSUN1ZXlqdXR6UF8xMG5JWGNmVjk3elhDQ3k3WXdySDRB?oc=5",
+   "t": "전력기기 수주 37조 8600억 쌓은 한국, 美 데이터센터 돈줄 막혀 2GW 공사 멈췄다"
+  },
+  "a009d9b6": {
+   "s": "MITテクノロジーレビュー",
+   "u": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOYXMwRVdlWTUtOGdEM2RwRXQ2SmtpWXFzcEtTNEdvWEdiRW1xUXQ0NlFtZ0JvWFZSRFNuSDVnNmR2Xzd3UzZ6Qk9VVzdYZVZLbFdNcGQ0R3JlaTY0RXV0aHVzLW9LZE0xTGdQbHRpQ3U1QXJMd2UwSkdLV2VPX2lmQ0ZmTjI0YWh6Q2VjN3FodVR5OG5KSXNLQktDWjZ1bmtHN3VpN2E2UGg?oc=5",
+   "t": "日本への出荷も停止、中国がレアアース「ディスプロシウム」で揺さぶり"
+  },
+  "d94ba5aa": {
+   "s": "マイナビニュース",
+   "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE12Y1JzQlE4UzdFUnBnWU85cms5REdMb0dqOVo0a2V2T0VZVU1kWVpBdFNaM1pJV2VSV0haMWNJRVlBeEZvVWNkdEJBWnhWbUl0TVZQUHRoVlJqd3Nwem0xeEtud2txX01y?oc=5",
+   "t": "AIデータセンターの電力設備導入を最大50％短縮へ、NVIDIAなど3社が新設計"
+  },
+  "ad5148f4": {
+   "s": "Pasquale Pillitteri",
+   "u": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1aQnp4dTB1RTI1UFJoanZaZVpCVnBsX01JQTlOblpxckN3dkIzVVJnekV5TTB2dlg1NUtNYVRtQ25rbVhjNFY4bHZld1BEZW1JNVg1cXllWDlMQkd3VXp1cXlHc1NfWWc0OThLV2R2RlNfb1QyZnBLQXc0WQ?oc=5",
+   "t": "PJMが2027年からの停電リスクを警告、データセンターへの送電を先に止める権限を求める"
+  },
+  "291b39b4": {
+   "s": "퍼블릭뉴스통신",
+   "u": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9KVUhUcWhQYkdUQlo0VHlST2FIS1FFLUE2Nm0zU2VhaDFicW0ycllXVDlkLUZZUlhDYnJjV2Z1VWJWRVNYaHFUbExGcUpVOUlPVlJsTnNjaldYRGs1dW1hWUc5Sy1uSG9vYy00?oc=5",
+   "t": "LS일렉트릭, 100분기 연속 흑자에 수주잔고 7조원 ··· 안정성 넘어 장기 고성장 본격화"
+  },
+  "a2d8e74a": {
+   "s": "매일경제",
+   "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBCN05wc2x1OU8xS3VJTDNUTWRNRTk4NW9mNmt4WUxQMEtBQ1VFaUVfNjNzRnVKcGhpSHozUExsQWJvbWZfd0pYNXcxdTR4NDkwdGc?oc=5",
+   "t": "市民の勧告案に沿うには…大型原発をさらに10基建設する必要"
+  },
+  "5fa4ca57": {
+   "s": "SR타임스",
+   "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5YQW9BanQ1OTNaVWF4TDdMZDhDR0txM1U3d0lsT3NzclMtZGFHdDl4VklGWkdnV0Y3S1lyTmdqVTFfa2lfT1d3RWlfNDlQX2hXd0JSNEU5UHhzeTA5VjhpYUdzZFFzQmfSAWtBVV95cUxPajFHSTcteUZEZDljXzg5SHlTeXdVNXpPRlVPZl9yTFFiYUR3UUwyYmJuOHpjTkJqRURWT0FZN0dfTk1OU0xDSGJPTldDQ1FPQmZMWmQ1WE9wTU53MUhxY1N3NWhLbDZEVk9aMA?oc=5",
+   "t": "효성중공업, 일감 19조 쌓고도 주가 반년 새 43%↓…납품 속도로 반등할까"
+  },
+  "2643ee80": {
+   "s": "폴리뉴스 Polinews",
+   "u": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBHblhjTkcxakNEZEZSZkZxMC1Qd3hzNW9xM045dnplTWJCbWpSakNUSmFzbW95N3IzYmtwYjczVmU0bzRha2gyaXJDVk5MVHZCdWZyMnFWdmVNNzFkMnFpUFJlbDI3UlpINWxDbU53?oc=5",
+   "t": "HD현대일렉트릭, 5919억원 투입해 한·미 생산거점 확장···전력기기 공급망 강화"
+  },
+  "def25fbc": {
+   "s": "핀포인트뉴스",
+   "u": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8zamtXLXR1emdwLThLanhGblpwY21EajBhNnJNb25oUHg0S0RlVTNsUHYyMXRlcndaZTJSTllEUklZZmNGYkR0SHdlOFhzX3Jrc1IyVTQyZXNtVjh4Xzh3OGRDTFI5ZlRGLU1sLUs2R0pEdUHSAXdBVV95cUxOU1l5WEZseUJqYkRpcnNpTUJZUnNzSEZnZ3NmbXFCcVF0NXpqSncwdkZsNjFEa3V4WWNCa2NHbllDcm10OHBBSlFoOHNkZVNyajNyajlwaVlHSDNyZUVubGRudldld1NRTVJMeU5IYXo5ZHlDQzk3Zw?oc=5",
+   "t": "전력망 병목이 부른 돈잔치…산일전기·HD현대일렉트릭 폭주, 변압기·해저케이블 판 뒤집기"
+  },
+  "459dfc68": {
+   "s": "데이터투자",
+   "u": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBxMjE0M2RLNHpic01ybFJHSzdEY1BvRVRzMXAxQjVKd3NUMC10SzJWSVhBRVJSb3BhQ28zbHVlbzlnS19DSEVzQ0lCTXJNamZzS2gxUDh5WFNVUW9kMWJPWWU5OFFXN0R6MHZBdFFUWHBJS28?oc=5",
+   "t": "워딩턴 엔터프라이즈 \"데이터센터 액체냉각 탱크 매출, 하반기 2배 가능\""
+  },
+  "7ae5e3ae": {
+   "s": "Yahoo Finance",
+   "u": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOOVJLaE5DanNyX3Y5QVdjVzRiWGp6Z3NmRnllVmlXOGxsa2VXZXFUd0RsX2hzb3pHMGljUXY0UWMyOFltZGZwZDIxdjcxbXlTQ3IyakttZ3duNzZkVFMweTJIdnE4aS0yVk1OVWpOVlVhczRxVXBsNTZTLVJVRW5ESzI0OHhCbGRCdTBXbkFMMVM?oc=5",
+   "t": "CDM Smith and Amazon Advance Plans to Power Mississippi Data Center Cooling with 100% Reclaimed Water"
+  },
+  "91da219f": {
+   "s": "Contracting Business",
+   "u": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPT3l1dm9XbGxXa2RocHgzNkRfcFVjWlg4TlhNbFhWR1VJUmgtX2pZdm5YZ2J2eWg0M1FhdjE0Zm1oeEZNcUY3VzF6cGR5RlRPV3AxeVFzakZibGtIZWZBMHlDVDlPN2NXcUpMa3VETUk0Q0lIUnQ2TFE1Zkx3RXlicmcyYkRyUjFUZmlWVERReThKTEVWaGRUUmFYNjlKVE4zYzZWdTBpT0hUM19KaUlhdTdyNkJ2azZtYUxnVTBvSmdueGY0ZFQyR3ZlQUZQUQ?oc=5",
+   "t": "AI Data Centers Drive Demand for Liquid Cooling and Energy Efficiency"
+  },
+  "3cee382b": {
+   "s": "Dell'Oro Group",
+   "u": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQdWdLYzRaa1JnOFQzdllOc3RtaFZKcVQ3NFVuQ3JjZ0ZwN1VJWGs5RmlrOENCVjZmVzV4RnZGVG51MTU1Q1p5dmVyVTczcEpoRmR4YU9PLXFVc3MxdXdKcHhhazBObkxoMThVZWZfaEtGeDlZa1MtWEJyN1l3S2JYSGdZV0p4ZVF2RVJWMQ?oc=5",
+   "t": "Data Center Physical Infrastructure Market Grows 39% Y/Y"
+  },
+  "1db03206": {
+   "s": "핀포인트뉴스",
+   "u": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5Qb1QzU3JOTW5KXzZoU09vUmdhdldJVGRKb1VTdi1vdEdNWFp0OWpRUFhWczBnYnM3bUZEay1IdUJpbG9Ec25kaThPTTl5SUtKSkRDNGJQeEZqdHh2c3dsWm1IYllXcVF4dTdtSUMwWGsxTWvSAXdBVV95cUxNYjRqSUM2c2sxeVhLU1BuVUxYWDZPeEZhbGtRMTRQS215Q2E4cVBvTm1EcFBXR3hITFc5QlZJMXZpd2tRLXhlYU15MEJ6Z09WU2IzTHVwWVo2Z3VYOTdJLWp0Z1pBUk9hNDJpOTRmMWZPTlZhYUNrZw?oc=5",
+   "t": "AI 서버만 뜨는 게 아니다…미국 전자부품주 달군 ‘광통신’의 힘"
+  },
+  "f5ffc741": {
+   "s": "Optics & Photonics News",
+   "u": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQLTFvaXVzZ0xiLVJNQjVtRVhPRWhBVXNxTGdiQTdFUGlvOUh3YThLaXZGWWphZ21TZkxvMHZoYkR5LWlTcjAzaC1QRHIxYzFLOXpqa3M1MFNIN0lWTDhOZmVoZUdPdm5zaDFlQWVrcG1NQTkzRHpUNk1QZXVpeW5LYjY4N3VCOTZlVVh1VzBFMHdPbDl1M01VNkJBNkdlQjRNQ1c3WU56UDdDVWxHQS10UWZkMTRGZ2hzVDBTYmhJVzZoT3hnZGc?oc=5",
+   "t": "GlobalFoundries Secures US$300 Million to Advance Optical Interconnects"
+  },
+  "0008bc46": {
+   "s": "머니투데이",
+   "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5BaDVxejAtRDRDSkQtdHZZNnFvQ2IzZmJ6YUg2UzE1c25KcEN2dzR1cl8waGVINURhQzJPSGlDcEJaUURGQzN0dVR2V3RnWnhKanlBVWRITXk3VjM5LVVEMTc0MnlkdERp0gFuQVVfeXFMTXIxWkpURVctRVY2dVl4WjcwbG9FdHZfeTZPLUpLWTdxczcyWjZYV1I4c2dGem5yZldsc2M4dmxLSm1YNXh0RXlGdjlqNWNDWXI1WGJGMEpIbUdmY3NreWRmNzBhYkozVXAwMDFXc0E?oc=5",
+   "t": "데이터센터 '광연결' 뭐길래…아마존-ST마이크로 손잡았다"
+  },
+  "ac4eb5ba": {
+   "s": "TradingView",
+   "u": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOZWVNa3JQN2hNZzQwM0VnSzRKTnNmdi13SnlNRU5UWXNxX3RpT2JYQkh5QlFlZjhUbjV4QmU2elpsSEpCLVlCNW4yVzczU2pTeW5EVklEakFSbUg1OWhFVEVjelN3RXI0R0R6UTAxQ0lWQlE4N2s4QWc0c2hMMjA2ZDEzWTFFR1RhbFR1MWliT3dpWm9sRUJkRlIwUXdEVFFaZEFGN3VOZ2Z4VUJaNGx1VFRnX0Q4VzJnckg5SjVBZWdxSWpyb0lsQ2I0VlQ1dVRtSVY1MUhR?oc=5",
+   "t": "MaxLinear Sees Strong Orders Into 2028 as Optical Growth Outpaces Expectations"
+  },
+  "305725c1": {
+   "s": "Qualcomm",
+   "u": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNUGFvRTRrdXNfeFFoWWNBQ1hmSEIxczVFLVFxYmduNVFhb01falNTTEdqNEEzTkhlejZWQ1pxLUVTc3o3ekg5dktndzE0MGliM2IwdXdDeGJoakFYT2kzU1QyRS1KbWlzcnV4R18tbUtGR2ptd1ZnMUhsb1ZQMEtObWNKYw?oc=5",
+   "t": "AI’s next bottleneck isn’t compute: it’s moving data"
+  },
+  "e9bb1200": {
+   "s": "Fierce Network",
+   "u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNVFQ4ZllQOHB2N0gycUd4a0w5WW10YjJ4TWgzWlFvSGd1b0JacnRRQmwwZ2lKVDQyYnplMmR6SjIwX01HWGxLc2tDVGJwTlE0TGh3MlZFcVpuUlNzd2h2b2tNMmpIbWZwVElwbk1TM0oya0xaSmxWZTF1clk4eUNHekVRTlpNaTh6RWVQTzN0eEtMNFFkRl9XdXBXSQ?oc=5",
+   "t": "The new optical tech poised to rule the data center: NPO, CPO explained"
+  },
+  "61c3fd32": {
+   "s": "BigGo ファイナンス",
+   "u": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4xS3FNTm1sTFVWWVliM2hFR3lqVGI4M0dYdVVSdmdlTWFNckw2WHFvVUpMZDdLZTk2RG1jMktTUkZrbDJCMnUzX092MlljVjFmMVFPYXB4eGY1UHZTcm1qcERvZENkYy1LQ0tmSjdobTJ5Sloz?oc=5",
+   "t": "Velo3D、AIデータセンター向けガスタービン受注で株価が一時急騰"
+  },
+  "419493e3": {
+   "s": "Investing.com 한국어",
+   "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9SQXFaTGlUR1JyRzRKbEdlcE0wVlJvV2tKdmJlLUJZd3JvSUdvNVB5X2ozN3RGT2g3TFBDUW14TWpBV09fZ1o2amd1MkVYS2JEZHRrLVBYekFiZzZfbEpaeE9qeWd6b2hUcWI0cnd5TTM?oc=5",
+   "t": "Capstone Energy+, 뉴멕시코서 2MW 가스터빈 추가 수주"
+  },
+  "d0a136b1": {
+   "s": "Seeking Alpha",
+   "u": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNTnQ1MVU5YjRRTUFLYTV2Z0FGckM1cEpBbmxwUWNQdmpKeXdCejRLS1dIbUI0Z09sZlVSZDFncUljaHoteTVOb2tET3luMkdFbjM1T29TUHBZbm1pdnpGTUpTWTJ0a214bWNjZVFqMWluNVpFX2YtcGNrWlZ1UkNFanBmTjFzM19SdkVMcmluZlhrOUV1T0tJRWV3?oc=5",
+   "t": "GE Vernova: Strong Monetization Of The AI Power Demand (NYSE:GEV)"
+  },
+  "ba27e467": {
+   "s": "비즈니스포스트",
+   "u": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBoMjNNRjNlU3NNVTQwR084T01ETjhPSElPWTUybkQxR0FtRko3Uk9Ua3NQX25WcDMzRWw3NUtfc0tOSGNGUmZGdEkwbWtKOGZkbnJFU3J3Vjh3U2RUc05FMjNDOFZoRzM0aWY1S0JFZlJTOFE?oc=5",
+   "t": "미국 AI 데이터센터 전력난에 가스발전과 SMR '결합' 대세, 두산에너빌리티 중장기 협력사로 입지 키워"
+  },
+  "96652113": {
+   "s": "한국정경신문",
+   "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5xS0tBQUZGczhGaWhSUUxHcHl6eWxIZ2YwaExVSDhLUnNjdWk5cmUtaGhUV2hOcVhnWDQ0cnhBVko4dHJBb21wclpQOEt6TUx6aUE?oc=5",
+   "t": "두산에너빌리티, 일감 1년 새 10조원 증가..수주잔고 27조원 육박"
+  },
+  "6fb110c6": {
+   "s": "더구루",
+   "u": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5ubFlYVGJsaE05eDVmd2tKcjdJVGcwanBOdVU2VEJMY3RZNGQ3WVFENHg2MEMzMVVtQU9uWE91T3IxUmNPNXphRU1NYTZGR3RBaFVMWExyOW5HWHB5SkNtR2gycw?oc=5",
+   "t": "美엑스에너지, 데이터센터용 SMR 사업 추진…DL·두산에너빌 수혜 기대감"
+  },
+  "5a0ac8ef": {
+   "s": "녹색경제신문",
+   "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBhNzUxWXlFeWxqbEFaMF9HMU91aVdQWHBzdVFJdFRKTmZrc1ZzeWFFT3VvVnphMVFnSWROLS1ocXZva0RrOVVYUjJqMVpYZXFnSFQwNkhRNjZLTUxBOVdJZjcxWFM4YThm?oc=5",
+   "t": "한국주강, 1000억 규모 단조용 잉곳 수주…지난해 매출 2.5배"
+  },
+  "aa2eb6c1": {
+   "s": "헤럴드경제",
+   "u": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9PamtqQy1OeHF5bDBYZ2Nxb3hUNXRmMEUtWEU0cWxnX3RaZHQ2aTZUY0NEc09TTVR6WFVJampEQnV4NmtGZ2hSSnZCLWZwZkxJVEtOOXJB?oc=5",
+   "t": "경주 중수로해체연구소 개소…원전 해체 로봇실증센터도 착공"
+  },
+  "718aece7": {
+   "s": "헤럴드경제",
+   "u": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE44TlozdWsyeGIzRkJId2lpOHFfOUktMklyWG1CN3VPS25qaGJISzRnYkZUaDVrbWNQa2tNREU5Zk1KQ0RzdTZwbHdmYjRPSm5xb0hWZmpiMA?oc=5",
+   "t": "Gyeongju opens heavy-water reactor decommissioning research center, breaks ground on robot testing facility"
+  },
+  "c0724b45": {
+   "s": "투어코리아",
+   "u": "https://news.google.com/rss/articles/CBMibkFVX3lxTE04M2NjNUFmb2JvX3BadnNkOE9HQWItdEZmRXRQZERqWGJjM3BwMEZaWEcwSEk4eUxRTndmbkNxVVdJVExTZkJ3NTJ4YVV6dVlqYTlybGdvVmVCOS1xNzRZWno0bzV4bzBQR2NiYkFn?oc=5",
+   "t": "원전 해체 로봇, 경주서 성능 검증한다… 로봇실증센터 착공"
+  },
+  "92b2b485": {
+   "s": "Cumbria Crack",
+   "u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOeVM3ME9NbGw0Vng5S2xlRDR1emRiS0NCbnA1Tlg1aVJnaUVIRDVVdHZBeUZVZHFzYXpleTZUYVRzSjI2Y0N5LTR6THBxSkluNlY5TGhsVUNUN0RFYklQMUpFNE51Snd4c3ljWnBneHhFR3h0RElkeFpxLTFGa1JLc3A4V0I5alVTZk5GeWVuS2VwcVhXRng3eUNkLW1jc3hyTV9F?oc=5",
+   "t": "Contractor appointed to build £14.1m West Cumbrian innovation hub"
+  },
+  "c8da39d9": {
+   "s": "국제뉴스",
+   "u": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB5Q2YyTUhkU29Zb3UzWXhreVNpdkpkb0FEaThiMV8zdWsyZGN6SEljNTEzYUo3WnZsb1V2UE9uRTF3anNUQjFjNDJWVTBrSnNCd19ac1BoeGR4LUJaeWVNSFdMVy02Vy1kdWpqc0Fn?oc=5",
+   "t": "\"글로벌 원전해체 허브 뜬다\"…경주시, 중수로해체연구소 개소"
+  },
+  "cd8f23ed": {
+   "s": "Cumbria Crack",
+   "u": "https://news.google.com/rss/articles/CBMingFBVV95cUxPbUJQbVllNkFqSjRMYjRfQW9FcHRoNVZJbjBYUnJtbkFocWJYcWV5MFZ5YkZsV1p2aFRVUXlGZXhzRV9iTEdoSEphWHFoeXNBZTJYbGZHWEVxNlRxUVdGQjVKejluOE5tRU1jM3RCUW5QREZaTDF3WlBVNkpPOHJTN0tsUkdsWFZDeWQwcDlsZ19xcG1mSWlNSFhrSUJGQQ?oc=5",
+   "t": "Five teams win £10,000 grants to tackle nuclear pipe blockages"
+  },
+  "96b8622b": {
+   "s": "뉴스타운",
+   "u": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBIVXdxbGlqYkpqQUlkYlBMd0JwRDRaTUwwNVpEZXZhVXpXZnpodXBwRVo5Z1NEY0ktdGY2b2REdnhUTDRfMVVZVDdfSGNOeURjNzBOYklJSnoyQmd3UmQyT0NSaGxJM1VyTW0tYmJB?oc=5",
+   "t": "국내 유일 중수로해체연구소 경주서 개소…로봇실증센터 착공"
+  },
+  "f4e2c6ad": {
+   "s": "이로운넷",
+   "u": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE03WjllVDVXbHhQOWUxVE1OTHhRM1lJLXN4RXR3Qko2VHVPeGxUQkdibEJ0M3lvWmRiaDVpd21wQ0d4R1JBMHVORVhxU1M0TUR3UVY5R1lzcGo1VDVhbVBCdjNZdE9IZw?oc=5",
+   "t": "경주시, 723억원 투입 중수로해체연구소 개소…원전 해체산업 기반 확충"
+  },
+  "be03f6ab": {
+   "s": "reNEWS",
+   "u": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOZVI4bFFuajlQRE4xWmE3aWgwZ3U0RXNUaDd6Y0NqNDYyaGxCUlc4S05MYzVZeUxxLXpsdVVqcDFydllCMDctZWhHSVhINWZlSFVfcWNhT0hkbFd3aDNGMWwwRWlmcTV2Z1JKczF5VEhvSU1tYU4zYlNSNHoyenhKeHQtVHF4QQ?oc=5",
+   "t": "WindEurope challenges EU turbine waste plans"
+  },
+  "a9e3f107": {
+   "s": "WindEurope",
+   "u": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQbktBZnVubXJIZDJsVVVlQXJCM0JWQVdGRmlLY01IUzJCUmpsQlhHLXAtOVBDQV9lOXQyZncwT0VMMUgtRlZHalR0a3pWdWJXeFdVMXhac1pndVRHSzJvWTY3Z0kzRkdJeFh0aVVaNUN4dERmOC13bVFJalNILWpWV1h3cldfaWthX0VESkNaUWFzbndfem83SjZvLUk4MVE4SjltM0FhY2pZeGE2V1pzTUc2TlYxMmpVR1d3T3U0MTFjQy14?oc=5",
+   "t": "Circular Economy Act: Europe must support circularity without creating needless costs and red tape"
+  },
+  "17f06489": {
+   "s": "Yahoo!ニュース",
+   "u": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9MbVpaY2twdHBrZmROV081VmlKWUxiMXNmelNYY3pTVDJqX1p2ei1Yb1ptcGNVNE8xRUpPU1Z0NnlFSmplUXc5VlNrV0xsTWZscmRDUm5PSlJDbDVrUDZ6cXFjRHdZUHFWYjFNREowSUdfTWtMRkpBSGdabnVtaU0?oc=5",
+   "t": "火災の風力発電所 風車解体17日に終了 21日にも立ち入り規制解除へ（鳥取・琴浦町）（TSKさんいん中央テレビ）"
+  },
+  "78aa9873": {
+   "s": "POWER Magazine",
+   "u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQNVNQYVRWOHNWcGNVeTlkWnNWNS1DVEZhM0J3M3ZTOVBvb2taVnZUZ0Z2QW0xVEZZYkEtRlplOXJDMnFadG1RQzAyN3BfS2FPYy1FRjU2Q2JpR3lkek5aakctbHp1YUFyVHIxQlFod2xlUWQySGtZMnNLSTBlUWhCdWtwQ2JQak5TVGV1S2hPOGJsZ0xlc1BUYm54LUxxREJPZ0xWd3plRWJpREo2T3cycVU5MnRBUQ?oc=5",
+   "t": "Rehlko's UK Energy Storage Push Closing in on 1 GWh as Europe Intensifies Battery Buildout"
+  },
+  "70554b86": {
+   "s": "CEO Magazyn",
+   "u": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5RMmZMT2w3clN1dnJ2R3BmYXNRektsV1NYbHV1VllLWVZQanVvdmhkdGZUbEJrNDZKY1Fnd012R2RhZUVsdEtrZkd6YkZrOElWYTVxNGdqaW5meDBYdVM5QUpxU05JLUY4TDZSVGIxZWJ5WGM?oc=5",
+   "t": "Poland has ample gas and coal for winter, but prices remain volatile"
+  },
+  "2c382f5e": {
+   "s": "ESS News",
+   "u": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNd1BTOUZuRWtGc0IwcV9SNGRyRS12QnhEeThsQVVDMG5LUTU5OUFoU0I3THA4MS1iQ1RjSnJrbFlnRnJaU0t1a1E5a3FmZFJtdVlwUXdxVmtjU0FXbUdwQ3ZjN1UxNmJRc1lWaTBiRVR5Z1RlOV9oTGYwMnVMTUwwNUNCaWl4S1dsaTBOTG1zZkdpOS1nSkFZZ1dnbVlsOVQzbHotZ2k2SFRzMVd5Q0hJVUM2NXdnU0t0WlUzNEM1b0NhY19sMmJz?oc=5",
+   "t": "EnBW is building a 2.7 GWh energy storage facility in Germany at former nuclear power plant"
+  },
+  "086ce50c": {
+   "s": "Energy-Storage.News",
+   "u": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNUklxM0VQdi1GaDl3YUpWM2xQX256ZHdldUhfWThJZXJCZTVuQllWY2JQVlZMNjBEMVplTzRkM1JKTHB6QzBveDFEYXZiN3NXRFpLTnlxaTM0ZlpTRnNtLWtZTl9GY3d5czFIZjhnT0luUVZLU0x0clpfdFI3bWdRRmwtYTJtV1ZGc010bURVZlJlcjZxQld4cUpmN3FsZi15NUNpaE05OWxtWFQ5WkhkWmhqbk9BSjVqbGZWN2sxRmM?oc=5",
+   "t": "Flower, R.Power and ZE Energy secure offtake for 400MW+ of BESS in Germany, Poland and France"
+  },
+  "8cf4e44d": {
+   "s": "Taylor Wessing",
+   "u": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQUWt6LW9KLTV0VG1SclRKZE42LVVPSDkyWVB6LUhfMnN2WjZzd0JiWjdFZ011enhOUWdKeGVtQWN6NEhiRFNrcm11RnZSZDhHQ1FyYk1Od0R2cUhnbnJXTUM5ZEpjZnJYaTVKZWowYUgtaFpVaDlkYUdpSHFjZzZiRGROVll1T0VRU0tGOTBpaVk0YUxFOE5taXlqUkFHYU1Scm1nUFNQTmphQVAwV2lfeGNXdERKUE9JMmVxaFpzOA?oc=5",
+   "t": "New Cybersecurity Requirements for the Energy Sector"
+  },
+  "29e25df9": {
+   "s": "MLex",
+   "u": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQcDBaaGNKejJZb0ptcVhXZVZfWTYyUXg1N21Uc01pUE1peW1XSjV2VXVucHNYLW5JbE93M2wwYlJXQjhyLTcyWTdTdS1SZS11WkRCczlRdE5Gcm1yUkNha2hGa2N1R3BiaDhqcEhxVThTUm5zX1lCSUdycDZaRXVBSVIxdUJEZzNWM3JYY3ZCdUZWYlRoNDhUNGZaOWF2WDJ2Vk1KZmVnb1ppUlNTbEsyTDZta09MVDV40gFaQVVfeXFMT05UdVpubUVsNjd5RHB4TzJSVU9YemlkeEZVWjlBMi1vM1BHakVZcGQ1RGo1OWlEX1RZdDhna3k5RnFqdDdNd2JiblFYeW5fNTk2Vk5Oa3E3LUNR?oc=5",
+   "t": "EU carbon market revenues to fund €2.72 billion in clean energy investments"
+  },
+  "4357ddef": {
+   "s": "Energies Media",
+   "u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQZXhaRklMNTZ0emhjSnducHBNaWR2TXRtR01NQ1lpVU91NkxoZHY5VkVXWXJvX0h6WDhjbzJrcVRVVjVFWGpZZlN4NU9mMkd1R05yYXpnODNnZGRELWJ4UW9uS2VWRE03aXFMOURMTml0TUotcWhXRWdLdkVtQmlidg?oc=5",
+   "t": "Electric Hydrogen lands 200 MW electrolyzer deal for Reolum’s renewable fuels project in Spain"
+  },
+  "9b3a6245": {
+   "s": "ChemAnalyst",
+   "u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxObTRjdWFEempOaEZmU1hIeHZPZUlSc2dSeEdSeWFhZmNvRnhWUFVnVkFkNkVTQllxOVpZT0dYanN3WnVRNGEtSW1tM1N5RkF6bUtxclVHdjdLRTZnMlpZY0VMN2twYlQ5N182cmtlUU5wTVVDTHlIUmJQa0I0VDVyd09aWXVRSnduVnlJS2dxQ0NHTHFsOG5CYm1maS1ZS3NTdUlUSWpEdDJxVG5EdDJB?oc=5",
+   "t": "Next Hydrogen and IEPS Join Forces to Develop Green Hydrogen Projects in Alberta"
+  },
+  "52ceacf4": {
+   "s": "Pulse 2.0",
+   "u": "https://news.google.com/rss/articles/CBMingFBVV95cUxPY3ZYeHdGWEtuaU5pbWlqQ2pWdWNWUkJTMUd1djVDX2ZMcWdFLW1CYzVGRk9QV3VDblppQlc3SmNWUHoxNHp5c2Mtam1jOW5scnc2Y0RmSHFrTmtCQTVQTUphZ1RUaEpwRWxSU0hvQ1NFZ2ZSRlpUUkszaXB6aGpQZXhCd2JHcW1sVWM0WVJid3V4STNUaGlWQTAwbFJfUQ?oc=5",
+   "t": "Electrogenos Raises $7.3 Million For Platinum-Free Green Hydrogen Electrolyzer"
+  },
+  "238f3dc2": {
+   "s": "ニコニコニュース",
+   "u": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB6OVNxcWwwaGJ1NU5MaW5qVGFSdko0Q21GdzBUSEd0enM3N0FIVHNqcXY5LTU1RHdCdnlhSG5hQ2ZVLW9zNHR3eXRfdFdwaUFOME1OYUEwNmt0dVZNZDBhRVhJRHBoMXNBYXNiZUxTU00yc2gzdkE?oc=5",
+   "t": "JFEテクノリサーチ、CO2回収・貯留（CCS）設備の設計・材料選定を支援する高圧腐食評価サービスを拡充"
+  },
+  "4242d92f": {
+   "s": "밴쿠버 중앙일보",
+   "u": "https://news.google.com/rss/articles/CBMid0FVX3lxTE51OElsU2ZMamtsaV9oM2ZpbGhGZy1NaFBoWl9aVVNVeVBwLUxPNWdHY1YwenhMN0N0Skp5azh0OU0yWXZTak1pVkVnZkEzbGhXTDZEa21KY0tKd2otZFdLN21pOEFmOGdJYWItWUVEa2RYNU5DWWEw?oc=5",
+   "t": "캐나다 | 탄소포집시설이 지진 원인… 에드먼턴까지 위험 확대 우려"
+  },
+  "a405acb9": {
+   "s": "전라일보",
+   "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9Sa3htSGVnSmkxeS1CVlZMTl9oRVFlVUd1NFZFaEU2Ny12REI1YVR1OXc4WmZYZld1TEVkWEhGdi1pTHdIZV9uQWNxWGlwSGNWME1Oc1pLSFB1NkpOeVAzaHN4Q1h3c3F5YldnNNIBcEFVX3lxTE03d0xQNUVGUGpZZTRJOFJUX2lIMkJpQnRHaEoxWHBmTkxJaW1LVmlDeEpzZUxIVjNVaHNTaHU3X3NzNTdEYVBkd2Y1YXlGdmpKd0lmY0pzek9tQU1NMEtfSXEyYUNidzFpWnlKOGsyazI?oc=5",
+   "t": "원광대 연구팀, 미생물로 이산화탄소 저장하는 시멘트 복합체 개발"
+  },
+  "a5404cdf": {
+   "s": "아시아뉴스통신",
+   "u": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5Bdm1nT2R5blFZRDktbUp5cWtxOHBod0pOaEhvRzNEZ2RFbHRBZk8xME56R2tZTDhrUXhqVDI4aUpXRzlpS2djRldwcDFlcTc0eDBpOFZOQjd5VWNkOXRleXRvT0lCVjFsQzYzbjVoOUVaZ29G?oc=5",
+   "t": "밀양시, CCUS 성능검증·상용화 지원센터 유치…국비 100억 원 확보"
+  },
+  "ef12af47": {
+   "s": "수소신문",
+   "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9GblNUajRhdjN1Z3ItdlVxQWRnM0xreEt5cFNLUWF5UEQ2X3VRWmx2LTA1OVRCdzYxbmFsZ0hXRFJJSWpfQWNlalI1dHNNdzdpRlpyTnlvdHVRaHMwc3ZzQlVlbnpUTWtfTlM3NkFKdXbSAXRBVV95cUxNa210UDdpbktGMS1HbHRKbXY4M3ZuVjF6RE9VWHhwYVAxbUhpcUtlUDhCNkJzX25RaWJEZEJWenRvNE40ckRta3pNaGV6RWstN1Y5UTI0XzNMVDFSWi13cEZhQ2s1VGI0b0hlOGphS0U2VjU1Mg?oc=5",
+   "t": "크레아틴으로 CO₂ 수송관 막는 하이드레이트 억제"
+  },
+  "3500712f": {
+   "s": "조선일보",
+   "u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPdm9hTjJOQ1RJdkIyblBoQXFlVWg1MDVueE5hSWo2emFxRFZfWjZyYW40dXNDSkhxODN6X3RORGRwcjNGOGlSb0kyOUpucXRyeDJadlNvQU9tN0tRSmlVMC1abi1EQ0gzTklDbS01TGpKZHNpUEZ6YW9iV3AyVEVtNA?oc=5",
+   "t": "公論化でも市民8割「原発減らすべきでない」"
+  },
+  "a50ef96c": {
+   "s": "ニコニコニュース",
+   "u": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0tTWRLYUFQZjBvNHBMUmRfbkN4TkNZNlU5MEo0NEhCakxiWXN5NVNoVmR4RVR4cEhrdEFCM0hnQnRLeUVPdW0xc3FJNE1nRzI3QWJremJKajNvN1B4Wmg4Q1NxeDBZSFQzWjB6bVNodWZyay1faXc?oc=5",
+   "t": "Shizen Connect、Q.ENEST（キューエネス）の系統用蓄電池事業のアグリゲーション基盤に採用"
+  },
+  "7a6d2a91": {
+   "s": "Infoseek",
+   "u": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1YLWxLd25MSWQ0aFF2d0NBcUdfMy1oUHRPdHJtdFJxdmZhZWZNR3RuTlU4eXd2bnM1S19CN3U4QzZzTWo3OGlvVGM1M1ZOVExMcnZqMVhmREFKNFVTUDFBZHV6ZVI3RmFkclpJ?oc=5",
+   "t": "行政院、環境基本法などの改正案を可決、脱原発からネットゼロ目標に（台湾）"
+  },
+  "221448b0": {
+   "s": "ニコニコニュース",
+   "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1wOFZ5NjJSQ0VIMy1QNldnbFlSYVhtYy1IdXBIN2RFUGEwQ2xWZm1OLXB1eno3bGlNSmJBWmFudTRza3R4V0FBeVFfNGNudFV5d3Y4cTFnVWg1d290cXpSVDhqSTFLeU1Z?oc=5",
+   "t": "クリーンエナジーコネクト、第一生命・東邦銀行との蓄電池実証で「新エネ大賞」審査委員長特別賞を受賞"
+  },
+  "a55b7134": {
+   "s": "HTB 北海道テレビ",
+   "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB1VjZVU1lxMHFQVV9LYkVEdFczdkx0a0dOMjI4dGoxS0hTc2EtQjF4UzNiVE1RRkRycU1VakIzRWt0QUxpcnFkaEZsVG5lSXI4RkFGc1FST1Qzdw?oc=5",
+   "t": "泊原発再稼働は変わらず「来年のできるだけ早期」不十分だった防火設備 原子力規制の審査で概ね了承"
+  },
+  "5f189741": {
+   "s": "ｄメニューニュース",
+   "u": "https://news.google.com/rss/articles/CBMickFVX3lxTE9lbjUxWF9xd1ZyREZmWjN2SFNPdS16dWdQZEo3RlBQN1VXNFd5NEpNOUw0M0FmeDRiOXNnMFg3QlZJeUNtYjdFbGRTeWxfZ2FrSlVwNjhSTzZENXVrUXdrcC02N1NEUl9XVUdjcFVzMkpuZw?oc=5",
+   "t": "泊原発再稼働は変わらず「来年のできるだけ早期」不十分だった防火設備 原子力規制の審査で概ね了承（HTB北海道ニュース）"
+  },
+  "a9580256": {
+   "s": "ニコニコニュース",
+   "u": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBBbTJqN0xfWEpqeEYyVHh2VXlVZHhULURWNThkNEpjTDVDUklSb2hNc3NPVC03aWNyZjRIVTdKYUs5MFV1UHAzeWoxSklaQVU0WFR5Rw?oc=5",
+   "t": "【受託】キナンの太陽光発電所２案件のFIP転併設蓄電池の最適運用業務"
+  },
+  "f7b1c083": {
+   "s": "BigGo ファイナンス",
+   "u": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5XWG9odzFlTk5adUZLaWMzcVdMeTRnbUxxeVpLZ0RzM0d0QkJRY2M4VWZUcU5DTXJERF80cVYtck5TampDYzdNbWZiMEFyODBNQ3FOa2o0NEphY0pFRlVjT0xwU2dEZ1FMeEZuelFjTGY2YlRz?oc=5",
+   "t": "AIデータセンターによる電力需要増への対応、2040年の原発比率30～50%を勧告＝韓国"
+  },
+  "8403a83b": {
+   "s": "매일경제",
+   "u": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9EaGtJZXJFekNXV09CNnFHcmdvX0tmM19ObWNDdVNyU1BGSThxTkRIZU1Rb0duMGxfZFNYd1NWRmdBSjBpekxyVG5abS1pXzh3YTVV?oc=5",
+   "t": "「原発比率を拡大または維持」80%…原発新設に追い風"
+  },
+  "afbdfa57": {
+   "s": "朝日新聞",
+   "u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE43bHoybmFNMmZlYjU5bGlXa2UtdW5hNFBXNFkwRmk5U0NQQXJmM3gzS19OdEFGV1ItR3pzX1JGbng0Q2RyTDZMQXRWdmRaZUJKVnV3dXFZWXhReE1B?oc=5",
+   "t": "アンモニア混焼、核心的な道とは言えぬ 韓国、再エネ推進に転換 気候エネルギー環境相が語る"
+  }
+ }
+}
